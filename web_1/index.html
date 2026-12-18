@@ -3,623 +3,536 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Página web personal de Iris ChaCón — Desarrolladora Full Stack | Python · Django · React · Docker. Proyectos reales, TalentPulse y búsqueda activa de empleo." />
-  <title>Iris ChaCón | Full Stack Developer | Python · Django · React</title>
+  <meta name="description" content="Página web personal de Iris Chacón — Desarrolladora Full Stack | Python · Django · React · Docker. Proyectos reales, TalentPulse y búsqueda activa de empleo." />
+  <meta name="theme-color" content="#f4efe6" />
+  <title>Iris Chacón | Full Stack Developer | Python · Django · React</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600;700;800&family=Funnel+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <!-- Sprite de iconos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></g></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5M22 9v6"/></g></symbol>
+    </defs>
+  </svg>
+
   <!-- ===== NAVEGACIÓN ===== -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#hero" class="nav-logo">ICR</a>
-      <nav class="nav-links" id="nav-links">
+      <a href="#hero" class="nav-logo" aria-label="Inicio">
+        <span class="logo-strong">IRIS</span><span class="logo-light">Chacón</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Principal">
+        <a href="#why" class="nav-link">Especialización</a>
         <a href="#about" class="nav-link">Sobre mí</a>
         <a href="#modules" class="nav-link">Módulos</a>
-        <a href="#learning" class="nav-link">Aprendiendo</a>
         <a href="#projects" class="nav-link">Proyectos</a>
         <a href="#contact" class="nav-link">Contacto</a>
+        <a href="mailto:irischaconromero@gmail.com" class="btn btn-pixel nav-cta-mobile">Contáctame</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <a href="#contact" class="btn btn-pixel btn-sm nav-cta">
+        <span>Contáctame</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- ===== PORTADA / HERO ===== -->
-  <section class="hero" id="hero">
-    <div class="hero-bg-orb orb-1"></div>
-    <div class="hero-bg-orb orb-2"></div>
-    <div class="hero-bg-orb orb-3"></div>
+  <main>
 
-    <!-- Anillo decorativo -->
-    <div class="orbit-ring" aria-hidden="true"></div>
+    <!-- ===== HERO ===== -->
+    <section class="hero section-light" id="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="pixels pixels-tr" aria-hidden="true"></div>
+          <div class="pixels pixels-bl" aria-hidden="true"></div>
 
-    <div class="hero-content">
-      <div class="hero-avatar-wrapper">
-        <img src="banner_perfil.jpg" alt="Iris ChaCón — Creadora de TalentPulse · Full Stack Developer & Cloud Deploy" class="hero-avatar-img" />
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="status-dot"></span>
+              Disponible para trabajar · Máster APROBADO
+            </div>
+
+            <h1 class="hero-title">
+              <span class="scramble" data-text="Programa,">Programa,</span>
+              <span class="scramble" data-text="Despliega,">Despliega,</span>
+              <span class="hero-title-big gradient-text">Conquista.</span>
+            </h1>
+
+            <p class="hero-tagline">
+              Soy <strong>Iris Chacón</strong>, desarrolladora <strong>Full Stack</strong> · Python · Django · React · Docker.
+              Apasionada del código, la arquitectura backend y la creación de soluciones digitales reales.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-pixel">
+                <span>Explorar proyectos</span>
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+              <a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <span>TalentPulse · TFM Aprobado</span>
+                <svg class="icon"><use href="#i-external"/></svg>
+              </a>
+            </div>
+
+            <ul class="hero-meta">
+              <li><svg class="icon"><use href="#i-pin"/></svg> Zaragoza · Remoto</li>
+              <li><svg class="icon"><use href="#i-cap"/></svg> Máster Full Stack · Conquer Blocks</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="polaroid" id="profile-photo-trigger" role="button" tabindex="0" aria-label="Ampliar fotografía de Iris Chacón Romero" title="Haz clic para ampliar">
+              <span class="tape tape-top" aria-hidden="true"></span>
+              <img src="iris_perfil_real.jpg" alt="Iris Chacón Romero — Full Stack Developer" width="926" height="1024" />
+              <div class="polaroid-caption">
+                <strong>Iris Chacón</strong>
+                <span>Full Stack Developer</span>
+              </div>
+            </div>
+            <span class="sticker sticker-code" aria-hidden="true">&lt;/&gt;</span>
+            <span class="sticker sticker-py" aria-hidden="true"><i class="devicon-python-plain colored"></i></span>
+            <span class="sticker sticker-react" aria-hidden="true"><i class="devicon-react-original colored"></i></span>
+            <span class="tag-tape tag-open">● Open to Work</span>
+          </div>
+        </div>
       </div>
-      <div class="hero-badge">
-        <span class="status-dot"></span>
-        <span>Disponible para trabajar · Full Stack Developer · Máster APROBADO</span>
-        <svg class="badge-check-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
-        </svg>
-      </div>
-      <h1 class="hero-name">
-        Iris <span class="gradient-text">ChaCón</span>
-      </h1>
-      <p class="hero-tagline">
-        Desarrolladora Full Stack · Python · Django · React · Docker<br />
-        Apasionada del código, la arquitectura backend y la creación de soluciones digitales reales.
-      </p>
+    </section>
 
-      <!-- Tecnologías principales -->
-      <div class="hero-chips">
-        <!-- Python -->
-        <span class="chip chip-1">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <defs><linearGradient id="pyGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3776AB"/><stop offset="100%" stop-color="#FFD43B"/></linearGradient></defs>
-            <path fill="url(#pyGrad)" d="M11.914 0C5.82 0 6.2 2.656 6.2 2.656l.007 2.752h5.814v.826H3.9S0 5.789 0 11.969c0 6.18 3.403 5.96 3.403 5.96h2.032v-2.867s-.109-3.403 3.345-3.403h5.76s3.236.052 3.236-3.126V3.101S18.28 0 11.914 0zm-3.2 1.789a1.047 1.047 0 1 1 0 2.095 1.047 1.047 0 0 1 0-2.095z"/>
-            <path fill="url(#pyGrad)" d="M12.086 24c6.094 0 5.714-2.656 5.714-2.656l-.007-2.752h-5.814v-.826H20.1S24 18.211 24 12.031c0-6.18-3.403-5.96-3.403-5.96h-2.032v2.867s.109 3.403-3.345 3.403h-5.76S6.224 12.289 6.224 15.467V20.9S5.72 24 12.086 24zm3.2-1.789a1.047 1.047 0 1 1 0 2.095 1.047 1.047 0 0 1 0 2.095z"/>
-          </svg>
-          Python
-        </span>
-        <!-- Django -->
-        <span class="chip chip-2">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="24" height="24" rx="4" fill="#092E20"/>
-            <path fill="#44B78B" d="M10.8 5.5v8.5c0 1.8-.8 2.7-2.3 2.7-.8 0-1.5-.2-2-.6l.4-1.3c.4.3.9.4 1.4.4.8 0 1.2-.4 1.2-1.5V5.5h1.3zm1.5 0h1.3v1.4h-1.3V5.5zm0 2.7h1.3v8.5h-1.3V8.2z"/>
-          </svg>
-          Django
-        </span>
-        <!-- React -->
-        <span class="chip chip-3">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="12" cy="12" r="2.5" fill="#61DAFB"/>
-            <g stroke="#61DAFB" stroke-width="1.2" fill="none">
-              <ellipse cx="12" cy="12" rx="10" ry="4.5"/>
-              <ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(60 12 12)"/>
-              <ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(120 12 12)"/>
-            </g>
-          </svg>
-          React
-        </span>
-        <!-- JavaScript -->
-        <span class="chip chip-4">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="24" height="24" rx="3" fill="#F7DF1E"/>
-            <path fill="#180410" d="M6.003 15.834c.322.643.756 1.115 1.512 1.115.755 0 1.234-.378 1.234-1.82v-7.63h2.006v7.657c0 2.998-1.757 4.361-4.32 4.361-2.318 0-3.663-1.2-4.349-2.645l1.917-.038zm7.584-.36c.425.7 1.02 1.256 2.04 1.256.855 0 1.4-.427 1.4-1.017 0-.705-.56-1.01-1.506-1.444l-.518-.222c-1.494-.635-2.487-1.432-2.487-3.116 0-1.55 1.183-2.733 3.03-2.733 1.316 0 2.26.46 2.94 1.66l-1.61 1.032c-.354-.634-.738-.883-1.33-.883-.605 0-.99.385-.99.883 0 .617.385.867 1.275 1.25l.518.222c1.763.756 2.755 1.527 2.755 3.258 0 1.87-1.467 2.882-3.44 2.882-1.927 0-3.169-1.013-3.775-2.34l1.698-.788z"/>
-          </svg>
-          JavaScript
-        </span>
-        <!-- Docker -->
-        <span class="chip chip-5">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path fill="#2496ED" d="M13.98 11.08h2.12a.19.19 0 00.19-.19V9.01a.19.19 0 00-.19-.19h-2.12a.19.19 0 00-.19.19v1.88c0 .1.09.19.19.19zm-2.95-5.43h2.12a.19.19 0 00.19-.19V3.58a.19.19 0 00-.19-.19h-2.12a.19.19 0 00-.19.19v1.88c0 .1.09.19.19.19zm0 2.71h2.12a.19.19 0 00.19-.19V6.3a.19.19 0 00-.19-.19h-2.12a.19.19 0 00-.19.19v1.87c0 .11.09.19.19.19zm-2.93 0h2.12a.19.19 0 00.19-.19V6.3a.19.19 0 00-.19-.19H8.1a.19.19 0 00-.19.19v1.87c0 .11.08.19.19.19zm-2.96 2.72h2.12a.19.19 0 00.19-.19V9.01a.19.19 0 00-.19-.19H5.14a.19.19 0 00-.19.19v1.88c0 .1.09.19.19.19zm2.96 0h2.12a.19.19 0 00.19-.19V9.01a.19.19 0 00-.19-.19H8.1a.19.19 0 00-.19.19v1.88c0 .1.08.19.19.19zm2.93 0h2.12a.19.19 0 00.19-.19V9.01a.19.19 0 00-.19-.19h-2.12a.19.19 0 00-.19.19v1.88c0 .1.09.19.19.19zm-8.88 0h2.12a.19.19 0 00.19-.19V9.01a.19.19 0 00-.19-.19H2.15a.19.19 0 00-.19.19v1.88c0 .1.08.19.19.19zm19.71-.34c-.52-.35-1.73-.47-2.66-.29-.12-1.01-.69-1.89-1.69-2.55l-.34-.23-.23.34c-.46.69-.59 1.84-.1 2.72-.44.24-1.31.57-2.47.54H.56l-.06.35c-.18 1.9.08 3.79.89 5.34 1.05 1.98 2.62 2.98 4.68 3.21 2.41.27 4.97-.15 7.12-1.33 2.04-1.12 3.63-2.9 4.56-5.22 1.13.06 2.94-.02 3.99-1.95l.26-.49-.14-.14z"/>
-          </svg>
-          Docker
-        </span>
-        <!-- Render -->
-        <span class="chip chip-6">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="24" height="24" rx="5" fill="#46E3B7" fill-opacity="0.18"/>
-            <path fill="#46E3B7" d="M16.25 4C12.8 4 10 6.8 10 10.25c0 1.4.46 2.7 1.24 3.75L6 19.25V13H4v8h8v-2H7.41l5.23-5.23c1.05.78 2.35 1.23 3.75 1.23 3.45 0 6.25-2.8 6.25-6.25S19.7 4 16.25 4z"/>
-          </svg>
-          Render
-        </span>
-        <!-- Git & GitHub -->
-        <span class="chip chip-7">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="24" height="24" rx="4" fill="#181717"/>
-            <path fill="#ffffff" d="M12 4C7.58 4 4 7.58 4 12c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 20 12c0-4.42-3.58-8-8-8z"/>
-          </svg>
-          Git / GitHub
-        </span>
-        <!-- Supabase -->
-        <span class="chip chip-8">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path fill="#3ECF8E" d="M13.7 21.8c-.5.6-1.5.2-1.5-.6v-7.7h8.2c1.1 0 1.7 1.3 1 2.1l-7.7 6.2zM10.3 2.2c.5-.6 1.5-.2 1.5.6v7.7H3.6c-1.1 0-1.7-1.3-1-2.1l7.7-6.2z"/>
-          </svg>
-          Supabase
-        </span>
-        <!-- Cloudflare Pages -->
-        <span class="chip chip-9">
-          <svg class="chip-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path fill="#F38020" d="M16.5 14.5c.3-1.1-.2-2.2-1.2-2.6l-4.6-.6c-.2 0-.3-.2-.3-.4s.1-.4.3-.4l4.7-.6c1.6-.2 3-1.4 3.4-3l.3-1.2c.1-.3-.1-.6-.4-.7-.9-.3-1.8-.4-2.8-.4-4.2 0-7.7 3.1-8.3 7.2-1.7.2-3 1.7-3 3.4 0 1.9 1.6 3.5 3.5 3.5h11.5c1.9 0 3.5-1.6 3.5-3.5 0-1.6-1.1-3-2.6-3.4l-.4 2.7z"/>
-          </svg>
-          Cloudflare Pages
-        </span>
-      </div>
-
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary" id="btn-ver-proyectos">
-          <span>Explorar proyectos</span>
-          <svg class="btn-icon-svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
-        </a>
-        <a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="hero-bubble-btn">
-          <svg class="btn-icon-svg" viewBox="0 0 20 20" fill="currentColor"><path d="M11.983 1.907a.75.75 0 00-1.292-.657l-8.5 9.5A.75.75 0 002.75 12h6.572l-1.305 6.093a.75.75 0 001.292.657l8.5-9.5A.75.75 0 0017.25 8h-6.572l1.305-6.093z"/></svg>
-          <span>TalentPulse · TFM Aprobado</span>
-        </a>
+    <!-- ===== MARQUESINA TECNOLOGÍAS ===== -->
+    <div class="marquee" aria-label="Tecnologías principales">
+      <div class="marquee-track">
+        <ul class="marquee-list">
+          <li><i class="devicon-python-plain"></i> Python</li>
+          <li><i class="devicon-django-plain"></i> Django</li>
+          <li><i class="devicon-react-original"></i> React</li>
+          <li><i class="devicon-javascript-plain"></i> JavaScript</li>
+          <li><i class="devicon-docker-plain"></i> Docker</li>
+          <li><i class="devicon-postgresql-plain"></i> PostgreSQL</li>
+          <li><span class="mq-dot"></span> Render</li>
+          <li><i class="devicon-git-plain"></i> Git / GitHub</li>
+          <li><i class="devicon-supabase-plain"></i> Supabase</li>
+          <li><i class="devicon-cloudflare-plain"></i> Cloudflare Pages</li>
+        </ul>
+        <ul class="marquee-list" aria-hidden="true">
+          <li><i class="devicon-python-plain"></i> Python</li>
+          <li><i class="devicon-django-plain"></i> Django</li>
+          <li><i class="devicon-react-original"></i> React</li>
+          <li><i class="devicon-javascript-plain"></i> JavaScript</li>
+          <li><i class="devicon-docker-plain"></i> Docker</li>
+          <li><i class="devicon-postgresql-plain"></i> PostgreSQL</li>
+          <li><span class="mq-dot"></span> Render</li>
+          <li><i class="devicon-git-plain"></i> Git / GitHub</li>
+          <li><i class="devicon-supabase-plain"></i> Supabase</li>
+          <li><i class="devicon-cloudflare-plain"></i> Cloudflare Pages</li>
+        </ul>
       </div>
     </div>
 
-    <div class="hero-scroll-indicator">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+    <!-- ===== ESPECIALIZACIÓN (oscuro) ===== -->
+    <section class="why section-dark torn" id="why">
+      <div class="container why-grid">
+        <div class="why-intro">
+          <span class="eyebrow">Especialización &amp; Estado Actual</span>
+          <h2 class="section-title">¿Por qué trabajar con <span class="gradient-text">Iris Chacón?</span></h2>
+          <p class="section-sub">Proyectos completados y búsqueda activa: foco en arquitectura limpia, escalable y orientada a resultados.</p>
+          <a href="#projects" class="btn btn-pixel"><span>Ver proyectos</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+          <div class="ascii-wrap" aria-hidden="true">
+            <pre class="ascii" id="ascii-art"></pre>
+          </div>
+        </div>
 
-  <!-- ===== SOBRE MÍ ===== -->
-  <section class="about" id="about">
-    <div class="container">
-      <div class="section-label">Sobre mí</div>
-      <div class="about-grid">
-        <div class="about-text">
-          <div class="about-profile-header">
-            <div class="about-profile-photo-wrap" id="profile-photo-trigger" role="button" tabindex="0" aria-label="Ampliar fotografía de Iris Chacón Romero" title="Haz clic para ampliar">
-              <img src="iris_perfil_real.jpg" alt="Iris Chacón Romero — Full Stack Developer" class="about-profile-photo" />
-            </div>
-            <div class="about-profile-intro">
-              <span class="about-profile-role">
-                <span class="status-dot"></span>
-                Full Stack Developer · Zaragoza, España
+        <div class="why-cards">
+          <article class="dark-card reveal">
+            <div class="pixels pixels-card" aria-hidden="true"></div>
+            <div class="dark-card-head">
+              <span class="sticker-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V13M10 20V8M16 20V4M22 20H2"/></svg>
               </span>
-              <h2 class="section-title">Hola, soy Iris ChaCón</h2>
-              <p class="about-profile-sub">Python · Django 5 · React 18 · Arquitectura &amp; Cloud</p>
+              <h3>TalentPulse <span class="gradient-text">Aprobado</span></h3>
+            </div>
+            <p>Plataforma web completa para evaluación 360º y seguimiento de OKRs, con API REST en Django 5 y frontend en React 18 (Vite). Proyecto Fin de Máster completado.</p>
+            <button class="link-arrow" data-open-memoria id="learning-bubble-trigger">Memoria técnica <svg class="icon"><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="dark-card reveal">
+            <div class="pixels pixels-card" aria-hidden="true"></div>
+            <div class="dark-card-head">
+              <span class="sticker-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></g></svg>
+              </span>
+              <h3>Open to <span class="gradient-text">Work</span></h3>
+            </div>
+            <p>Abierta a oportunidades como <strong>Full Stack Developer</strong> (Python · Django · React). Especialmente interesada en proyectos de impacto y equipos con cultura técnica sólida en Zaragoza y remoto.</p>
+          </article>
+
+          <article class="dark-card reveal">
+            <div class="pixels pixels-card" aria-hidden="true"></div>
+            <div class="dark-card-head">
+              <span class="sticker-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 3v6c0 4.6-3.4 8.4-8 9-4.6-.6-8-4.4-8-9V6l8-3zM8.5 12l2.5 2.5 4.5-5"/></svg>
+              </span>
+              <h3>Arquitectura Backend <span class="gradient-text">&amp; Seguridad</span></h3>
+            </div>
+            <p>Modelado de base de datos relacional, sistema de autenticación personalizado (CustomUser) y control de accesos basado en roles (RBAC) con Django REST Framework.</p>
+          </article>
+
+          <article class="dark-card reveal">
+            <div class="pixels pixels-card" aria-hidden="true"></div>
+            <div class="dark-card-head">
+              <span class="sticker-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M6.5 19h11a4 4 0 0 0 .7-7.94A6 6 0 0 0 6.6 9.6 4.75 4.75 0 0 0 6.5 19z"/></svg>
+              </span>
+              <h3>Contenerización <span class="gradient-text">&amp; Cloud</span></h3>
+            </div>
+            <p>Empaquetado de servicios con Docker y puesta en producción automatizada en plataformas cloud como Render, Supabase y Cloudflare Pages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE MÍ ===== -->
+    <section class="about section-light" id="about">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Sobre mí</span>
+          <h2 class="section-title">Hola, soy <span class="gradient-text">Iris Chacón</span></h2>
+          <p class="section-sub">Full Stack Developer · Zaragoza, España · Python · Django 5 · React 18 · Arquitectura &amp; Cloud</p>
+        </div>
+
+        <div class="about-card reveal">
+          <div class="pixels pixels-tr" aria-hidden="true"></div>
+
+          <div class="about-card-head">
+            <div>
+              <span class="profile-kicker">Mi <span class="gradient-text">Perfil</span></span>
+              <h3 class="profile-name">Full Stack Developer</h3>
+            </div>
+            <div class="profile-links">
+              <a href="https://www.linkedin.com/in/irischaconromero/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a>
+              <a href="https://github.com/IrisChaConRomero" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg> GitHub</a>
             </div>
           </div>
 
-          <p class="about-description">
-            Soy una apasionada del código, el aprendizaje continuo y la creación de soluciones digitales de alto impacto.
-            He finalizado mi <strong>Máster de Desarrollo Web Full Stack</strong> (Conquer Blocks · IEAD), y este espacio refleja mi evolución técnica, arquitectura de software y proyectos en producción.
-          </p>
-          <p class="about-description">
-            Aquí encontrarás el <strong>código fuente de mi ecosistema web</strong>, un proyecto vivo donde integro buenas prácticas de ingeniería:
-            Frontend reactivo y accesible, Backend robusto con Django REST Framework, bases de datos relacionales e integración y despliegue continuo en la nube.
-          </p>
-          <p class="about-description">
-            Mi objetivo es aportar valor en equipos de desarrollo con una <strong>arquitectura limpia, escalable y orientada a resultados</strong>.
-          </p>
+          <div class="about-card-body">
+            <div class="about-text">
+              <p>Soy una apasionada del código, el aprendizaje continuo y la creación de soluciones digitales de alto impacto. He finalizado mi <strong>Máster de Desarrollo Web Full Stack</strong> (Conquer Blocks · IEAD), y este espacio refleja mi evolución técnica, arquitectura de software y proyectos en producción.</p>
+              <p>Aquí encontrarás el <strong>código fuente de mi ecosistema web</strong>, un proyecto vivo donde integro buenas prácticas de ingeniería: Frontend reactivo y accesible, Backend robusto con Django REST Framework, bases de datos relacionales e integración y despliegue continuo en la nube.</p>
+              <p>Mi objetivo es aportar valor en equipos de desarrollo con una <strong>arquitectura limpia, escalable y orientada a resultados</strong>.</p>
 
-          <!-- Barra de progreso Máster -->
-          <div class="progress-block">
-            <div class="progress-header">
-              <span class="progress-label">
-                <svg class="inline-svg-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M15.5 2A1.5 1.5 0 0014 3.5v13a1.5 1.5 0 001.5 1.5h1a1.5 1.5 0 001.5-1.5v-13A1.5 1.5 0 0016.5 2h-1zM9.5 6A1.5 1.5 0 008 7.5v9A1.5 1.5 0 009.5 18h1a1.5 1.5 0 001.5-1.5v-9A1.5 1.5 0 0010.5 6h-1zM3.5 10A1.5 1.5 0 002 11.5v5A1.5 1.5 0 003.5 18h1A1.5 1.5 0 006 16.5v-5A1.5 1.5 0 004.5 10h-1z"/></svg>
-                Progreso en el Máster Full Stack
-              </span>
-              <span class="progress-percent">100% Completado</span>
-            </div>
-            <div class="progress-bar-bg">
-              <div class="progress-bar-fill" style="width: 100%"></div>
-            </div>
-            <p class="progress-note">12/12 Módulos Superados · Proyecto Fin de Máster APROBADO</p>
-          </div>
+              <div class="progress-block">
+                <div class="progress-header">
+                  <span>Progreso en el Máster Full Stack</span>
+                  <span class="progress-percent">100% Completado</span>
+                </div>
+                <div class="progress-bar"><div class="progress-fill"></div></div>
+                <p class="progress-note">12/12 Módulos Superados · Proyecto Fin de Máster APROBADO</p>
+              </div>
 
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-number">12</span>
-              <span class="stat-label">Módulos completados</span>
+              <div class="about-skills">
+                <h4 class="profile-label">Skills &amp; Programas</h4>
+                <div class="skills-list">
+                  <span><i class="devicon-python-plain colored"></i> Python</span>
+                  <span><i class="devicon-django-plain"></i> Django</span>
+                  <span><i class="devicon-djangorest-plain"></i> Django REST</span>
+                  <span><i class="devicon-react-original colored"></i> React</span>
+                  <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                  <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+                  <span><i class="devicon-docker-plain colored"></i> Docker</span>
+                  <span><span class="mq-dot"></span> Render</span>
+                  <span><i class="devicon-git-plain colored"></i> Git</span>
+                  <span><i class="devicon-github-original"></i> GitHub</span>
+                  <span><i class="devicon-linux-plain"></i> Linux</span>
+                  <span><i class="devicon-ubuntu-plain colored"></i> Ubuntu</span>
+                  <span><i class="devicon-vscode-plain colored"></i> VS Code</span>
+                  <span><i class="devicon-supabase-plain colored"></i> Supabase</span>
+                  <span><i class="devicon-cloudflare-plain colored"></i> Cloudflare</span>
+                </div>
+              </div>
             </div>
-            <div class="stat">
-              <span class="stat-number">100%</span>
-              <span class="stat-label">Máster completado</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number stat-status-pill"><span class="status-dot"></span>Activa</span>
-              <span class="stat-label">Open to Work</span>
+
+            <div class="about-edu">
+              <h4 class="profile-label">Educación</h4>
+              <img src="banner_perfil.jpg" alt="Iris Chacón — Full Stack Developer & Cloud Deploy · Creadora de TalentPulse" class="edu-banner" width="1024" height="254" loading="lazy" />
+              <div class="credentials-stack">
+                <div class="credential">
+                  <div class="credential-top">
+                    <strong>Diploma Oficial – Máster en Desarrollo Web Full Stack (IEAD × Conquer Blocks)</strong>
+                    <span class="tag-tape tag-sm">Oct. 2026</span>
+                  </div>
+                  <p class="credential-issuer">Instituto Europeo de Alta Dirección (IEAD) y Conquer Blocks</p>
+                  <p class="credential-desc">Acredita competencias en <strong>Backend</strong> (Python, Django 5, REST Framework, RBAC), <strong>Frontend</strong> (React 18, Vite, JS moderno, SPA), <strong>Cloud &amp; DevOps</strong> (Docker, PostgreSQL, Render) y el Proyecto Fin de Máster <strong>TalentPulse</strong>.</p>
+                </div>
+                <div class="credential">
+                  <div class="credential-top">
+                    <strong>Certificación Universitaria – Máster en Desarrollo Full-Stack (60 ECTS · 1.500 h)</strong>
+                    <span class="tag-tape tag-sm">Nov. 2026</span>
+                  </div>
+                  <p class="credential-issuer">Universidad Internacional Isabel I de Castilla · IEAD</p>
+                  <p class="credential-id">Reg. FV: <code>202616519</code> · CSV: <code>c1731fb4f5fe...8504d8</code></p>
+                  <p class="credential-desc">Titulación universitaria (1.500 horas · 60 créditos ECTS) que acredita 16 módulos formativos: <strong>Python Básico y Avanzado, Django, React (Básico a Avanzado), JavaScript, Node.js, Astro, Java &amp; Spring, Rust, Linux y Git/GitHub</strong>.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="about-card">
-          <div class="about-avatar">
-            <img src="conquerx_banner.jpg" alt="ConquerX · Conquer Blocks — Academia Máster Desarrollo Web Full Stack" class="about-avatar-img" />
+        <!-- Impacto y resultados -->
+        <div class="stats" id="stats">
+          <div class="stat-card reveal">
+            <span class="stat-number" data-count="12">12</span>
+            <span class="stat-title">Módulos completados</span>
+            <p>Del prework y la lógica de programación hasta el backend y el Proyecto Fin de Máster.</p>
           </div>
-          <div class="skills-list">
-            <span class="skill-tag"><i class="devicon-python-plain colored"></i> Python</span>
-            <span class="skill-tag"><i class="devicon-django-plain"></i> Django</span>
-            <span class="skill-tag"><i class="devicon-djangorest-plain"></i> Django REST</span>
-            <span class="skill-tag"><i class="devicon-react-original colored"></i> React</span>
-            <span class="skill-tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
-            <span class="skill-tag"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
-            <span class="skill-tag"><i class="devicon-docker-plain colored"></i> Docker</span>
-            <span class="skill-tag">
-              <svg class="skill-tag-svg" viewBox="0 0 24 24"><path fill="#46E3B7" d="M16.25 4C12.8 4 10 6.8 10 10.25c0 1.4.46 2.7 1.24 3.75L6 19.25V13H4v8h8v-2H7.41l5.23-5.23c1.05.78 2.35 1.23 3.75 1.23 3.45 0 6.25-2.8 6.25-6.25S19.7 4 16.25 4z"/></svg>
-              Render
+          <div class="stat-card reveal">
+            <span class="stat-number" data-count="100" data-suffix="%">100%</span>
+            <span class="stat-title">Máster completado</span>
+            <p>Proyecto Fin de Máster TalentPulse aprobado y desplegado en producción.</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number" data-count="1500" data-suffix=" h">1500 h</span>
+            <span class="stat-title">60 créditos ECTS</span>
+            <p>Certificación universitaria por la Universidad Internacional Isabel I de Castilla.</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number stat-live"><span class="status-dot"></span>Activa</span>
+            <span class="stat-title">Open to Work</span>
+            <p>Disponible para incorporarme a un equipo en Zaragoza o en remoto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MÓDULOS (oscuro) ===== -->
+    <section class="modules section-dark torn" id="modules">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Ruta de aprendizaje</span>
+          <h2 class="section-title">Módulos cursados <span class="gradient-text">y dominados</span></h2>
+          <p class="section-sub"><span class="tag-tape tag-dark">Progreso Máster: 100% Módulos</span></p>
+        </div>
+        <ol class="modules-grid">
+          <li class="module reveal"><span class="module-num">01</span><span class="module-name">Prework &amp; Herramientas Web</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">02</span><span class="module-name">Pseudocódigo &amp; Lógica</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">03</span><span class="module-name">Linux y Terminal</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">04</span><span class="module-name">Python Avanzado</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">05</span><span class="module-name">Git y GitHub</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">06</span><span class="module-name">Bases de Datos SQL</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">07</span><span class="module-name">Entorno &amp; Metodologías Ágiles</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">08</span><span class="module-name">Automatizaciones y Scripts</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">09</span><span class="module-name">Frontend (HTML, CSS, JS, React)</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">10</span><span class="module-name">Diseño Web &amp; UI/UX</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module reveal"><span class="module-num">11</span><span class="module-name">Backend &amp; Arquitectura</span><svg class="module-check"><use href="#i-check"/></svg></li>
+          <li class="module module-final reveal"><span class="module-num">12</span><span class="module-name">Proyecto Fin de Máster (APROBADO)</span><svg class="module-check"><use href="#i-check"/></svg></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== PROYECTOS ===== -->
+    <section class="projects section-light" id="projects">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Portafolio Técnico</span>
+          <h2 class="section-title">Proyectos <span class="gradient-text">&amp; Repositorio</span></h2>
+          <p class="section-sub">Aplicaciones reales, diseñadas, desarrolladas y desplegadas de principio a fin.</p>
+        </div>
+
+        <!-- TalentPulse -->
+        <article class="program-card reveal" id="project-talentpulse">
+          <div class="program-visual">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>talentpulse-frontend.onrender.com</em></div>
+              <pre class="browser-code"><code><span class="c-k">class</span> <span class="c-f">OKRGoal</span>(models.Model):
+    title    = models.CharField(max_length=200)
+    owner    = models.ForeignKey(CustomUser, ...)
+    status   = models.CharField(choices=STATUS)
+
+    <span class="c-k">def</span> <span class="c-f">calculate_progress</span>(self):
+        krs = self.key_results.all()
+        <span class="c-k">return</span> krs.aggregate(Avg(<span class="c-s">"progress"</span>))
+
+<span class="c-m"># PATCH /api/key-results/{id}/  ✓ 200</span>
+<span class="c-m"># 11/11 tests passed ✓</span></code></pre>
+            </div>
+            <div class="pixels pixels-visual" aria-hidden="true"></div>
+          </div>
+          <div class="program-body">
+            <span class="sticker-icon sticker-icon-light" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg>
             </span>
-            <span class="skill-tag"><i class="devicon-git-plain colored"></i> Git</span>
-            <span class="skill-tag"><i class="devicon-github-original"></i> GitHub</span>
-            <span class="skill-tag"><i class="devicon-linux-plain"></i> Linux</span>
-            <span class="skill-tag"><i class="devicon-ubuntu-plain colored"></i> Ubuntu</span>
-            <span class="skill-tag"><i class="devicon-vscode-plain colored"></i> VS Code</span>
-            <span class="skill-tag"><i class="devicon-supabase-plain colored"></i> Supabase</span>
-            <span class="skill-tag"><i class="devicon-cloudflare-plain colored"></i> Cloudflare</span>
-          </div>
-
-          <!-- Titulaciones y Certificaciones Oficiales -->
-          <div class="credentials-showcase">
-            <div class="credentials-header">
-              <svg class="credentials-header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
-              </svg>
-              <span>Titulaciones &amp; Acreditaciones Oficiales</span>
+            <h3 class="program-title">TalentPulse · Evaluación 360º &amp; OKRs</h3>
+            <div class="tapes">
+              <span class="tag-tape">Proyecto Fin de Máster · Aprobado</span>
+              <span class="tag-tape">Full Stack</span>
+              <span class="tag-tape">En producción</span>
             </div>
-
-            <!-- Titulación 1 -->
-            <div class="credential-item">
-              <div class="credential-top">
-                <h4 class="credential-title">Diploma Oficial – Máster en Desarrollo Web Full Stack (IEAD × Conquer Blocks)</h4>
-                <span class="credential-date">Oct. 2026</span>
-              </div>
-              <p class="credential-issuer">Instituto Europeo de Alta Dirección (IEAD) y Conquer Blocks</p>
-              <p class="credential-desc">
-                Acredita competencias en <strong>Backend</strong> (Python, Django 5, REST Framework, RBAC), <strong>Frontend</strong> (React 18, Vite, JS moderno, SPA), <strong>Cloud &amp; DevOps</strong> (Docker, PostgreSQL, Render) y el Proyecto Fin de Máster <strong>TalentPulse</strong>.
-              </p>
+            <p>Plataforma Full Stack empresarial para evaluación de desempeño 360º y seguimiento de OKRs. Arquitectura backend con API REST en Django 5, control de accesos por roles (RBAC), frontend reactivo en React 18 (Vite), PostgreSQL y despliegue con Docker en Render.</p>
+            <div class="stack">
+              <span><i class="devicon-python-plain colored"></i> Python</span>
+              <span><i class="devicon-django-plain"></i> Django 5</span>
+              <span><i class="devicon-react-original colored"></i> React 18</span>
+              <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+              <span><i class="devicon-docker-plain colored"></i> Docker</span>
+              <span>Render Cloud</span>
             </div>
-
-            <!-- Titulación 2 -->
-            <div class="credential-item">
-              <div class="credential-top">
-                <h4 class="credential-title">Certificación Universitaria – Máster en Desarrollo Full-Stack (60 ECTS · 1.500 h)</h4>
-                <span class="credential-date">Nov. 2026</span>
-              </div>
-              <div class="credential-meta-row">
-                <span class="credential-issuer">Universidad Internacional Isabel I de Castilla · IEAD</span>
-                <span class="credential-id">Reg. FV: <code>202616519</code> · CSV: <code>c1731fb4f5fe...8504d8</code></span>
-              </div>
-              <p class="credential-desc">
-                Titulación universitaria (1.500 horas · 60 créditos ECTS) que acredita 16 módulos formativos: <strong>Python Básico y Avanzado, Django, React (Básico a Avanzado), JavaScript, Node.js, Astro, Java &amp; Spring, Rust, Linux y Git/GitHub</strong>.
-              </p>
+            <div class="program-actions">
+              <a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-pixel btn-sm"><span>Ver demo</span><svg class="icon"><use href="#i-external"/></svg></a>
+              <button class="btn btn-outline btn-sm" data-open-memoria id="card-bubble-trigger"><span>Memoria técnica</span></button>
+              <a href="https://github.com/IrisChaConRomero/TalentPulse" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><svg class="icon"><use href="#i-github"/></svg><span>GitHub</span></a>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== MÓDULOS DEL MÁSTER ===== -->
-      <div class="modules-section" id="modules">
-        <div class="modules-header">
-          <h3 class="modules-label">
-            <svg class="section-header-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
-            Módulos Cursados y Dominados
-          </h3>
-          <span class="modules-badge">Progreso Máster: 100% Módulos</span>
-        </div>
-        <div class="modules-grid">
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Prework &amp; Herramientas Web</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Pseudocódigo &amp; Lógica</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Linux y Terminal</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Python Avanzado</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Git y GitHub</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Bases de Datos SQL</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Entorno &amp; Metodologías Ágiles</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Automatizaciones y Scripts</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Frontend (HTML, CSS, JS, React)</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Diseño Web &amp; UI/UX</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Backend &amp; Arquitectura</span>
-          </div>
-          <div class="module-item module-done">
-            <span class="module-status"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg></span>
-            <span class="module-name">Proyecto Fin de Máster (APROBADO)</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===== ESPECIALIZACIÓN Y ESTADO ACTUAL ===== -->
-  <section class="services" id="learning">
-    <div class="container">
-      <div class="section-label">Especialización &amp; Estado Actual</div>
-      <h2 class="section-title centered">Proyectos Completados &amp; Búsqueda Activa</h2>
-      <div class="services-grid">
-
-        <div class="service-card" id="service-talentpulse">
-          <div>
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
-              </svg>
-            </div>
-            <h3 class="service-title">TalentPulse <span class="approved-pill">APROBADO</span></h3>
-            <p class="service-desc">
-              Plataforma web completa para evaluación 360º y seguimiento de OKRs, con API REST en Django 5 y frontend en React 18 (Vite). Proyecto Fin de Máster completado.
-            </p>
-          </div>
-          <div style="margin-top: 1.2rem; text-align: center;">
-            <button class="btn-card-bubble" id="learning-bubble-trigger">Memoria técnica</button>
-          </div>
-        </div>
-
-        <div class="service-card" id="service-open-work">
-          <div>
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z" />
-              </svg>
-            </div>
-            <h3 class="service-title">Open to Work</h3>
-            <p class="service-desc">
-              Abierta a oportunidades como <strong>Full Stack Developer</strong> (Python · Django · React). Especialmente interesada en proyectos de impacto y equipos con cultura técnica sólida en Zaragoza y remoto.
-            </p>
-          </div>
-        </div>
-
-        <div class="service-card" id="service-backend-sec">
-          <div>
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
-              </svg>
-            </div>
-            <h3 class="service-title">Arquitectura Backend &amp; Seguridad</h3>
-            <p class="service-desc">
-              Modelado de base de datos relacional, sistema de autenticación personalizado (CustomUser) y control de accesos basado en roles (RBAC) con Django REST Framework.
-            </p>
-          </div>
-        </div>
-
-        <div class="service-card" id="service-docker-cloud">
-          <div>
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
-              </svg>
-            </div>
-            <h3 class="service-title">Contenerización &amp; Despliegue Cloud</h3>
-            <p class="service-desc">
-              Empaquetado de servicios con Docker y puesta en producción automatizada en plataformas cloud como Render, Supabase y Cloudflare Pages.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROYECTOS ===== -->
-  <section class="projects" id="projects">
-    <div class="container">
-      <div class="section-label">Portafolio Técnico</div>
-      <h2 class="section-title centered">Proyectos &amp; Repositorio</h2>
-      <div class="projects-grid">
-
-        <!-- TalentPulse (Proyecto Fin de Máster) -->
-        <article class="project-card project-card-master" id="project-talentpulse">
-          <div class="project-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605" />
-            </svg>
-          </div>
-          <span class="project-tag tag-master">Proyecto Fin de Máster · Aprobado</span>
-          <p class="project-title">TalentPulse · Evaluación 360º &amp; OKRs</p>
-          <p class="project-desc">
-            Plataforma Full Stack empresarial para evaluación de desempeño 360º y seguimiento de OKRs. Arquitectura backend con API REST en Django 5, control de accesos por roles (RBAC), frontend reactivo en React 18 (Vite), PostgreSQL y despliegue con Docker en Render.
-          </p>
-          <div class="project-stack">
-            <span><i class="devicon-python-plain colored"></i> Python</span>
-            <span><i class="devicon-django-plain"></i> Django 5</span>
-            <span><i class="devicon-react-original colored"></i> React 18</span>
-            <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
-            <span><i class="devicon-docker-plain colored"></i> Docker</span>
-            <span>Render Cloud</span>
-          </div>
-          <div class="master-card-actions">
-            <a href="https://github.com/IrisChaConRomero/TalentPulse" target="_blank" rel="noopener noreferrer" class="btn-card-bubble">
-              <i class="devicon-github-original"></i> Ver en GitHub
-            </a>
           </div>
         </article>
 
-        <!-- Portafolio Personal y Centro de Proyectos Web -->
-        <article class="project-card project-card-master" id="project-fullstack">
-          <div class="project-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6.429 9.75L2.25 12l4.179 2.25m0-4.5l5.571 3 5.571-3m-11.142 0L2.25 7.5 12 2.25l9.75 5.25-4.179 2.25m0 0L21.75 12l-4.179 2.25m0 0l4.179 2.25L12 21.75 2.25 16.5l4.179-2.25m11.142 0l-5.571 3-5.571-3" />
-            </svg>
+        <!-- Portafolio -->
+        <article class="program-card program-card-reverse reveal" id="project-fullstack">
+          <div class="program-visual">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>web-personal-cloudflare-tjs.pages.dev</em></div>
+              <pre class="browser-code"><code><span class="c-m">$</span> git push origin main
+<span class="c-m">→</span> Cloudflare Pages: build triggered
+<span class="c-m">→</span> Deploying to production...
+<span class="c-s">✓ Success!</span> Deployed in 14s
+
+<span class="c-k">:root</span> {
+  --accent: <span class="c-s">#ff4000</span>;
+  --gold:   <span class="c-s">#ffbf00</span>;
+}
+<span class="c-m">/* HTML5 · CSS3 · JS ES6+ */</span></code></pre>
+            </div>
+            <div class="pixels pixels-visual" aria-hidden="true"></div>
           </div>
-          <span class="project-tag tag-master">Frontend &amp; Cloud CI/CD · En Producción</span>
-          <p class="project-title">Portafolio Personal &amp; Centro Web</p>
-          <p class="project-desc">
-            Diseño, maquetación a medida e implementación desde cero de mi ecosistema web interactivo y adaptable sin plantillas prefabricadas. Arquitectura frontend moderna con diseño responsivo y despliegue continuo automatizado (CI/CD) en Cloudflare Pages conectado a GitHub.
-          </p>
-          <div class="project-stack">
-            <span><i class="devicon-html5-plain colored"></i> HTML5</span>
-            <span><i class="devicon-css3-plain colored"></i> CSS3 Responsivo</span>
-            <span><i class="devicon-javascript-plain colored"></i> JavaScript ES6+</span>
-            <span><i class="devicon-cloudflare-plain colored"></i> Cloudflare Pages</span>
-            <span><i class="devicon-github-original"></i> GitHub CI/CD</span>
-          </div>
-          <div class="master-card-actions">
-            <a href="https://github.com/IrisChaConRomero/web-personal-cloudflare" target="_blank" rel="noopener noreferrer" class="btn-card-bubble">
-              <i class="devicon-github-original"></i> Ver en GitHub
-            </a>
+          <div class="program-body">
+            <span class="sticker-icon sticker-icon-light" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
+            </span>
+            <h3 class="program-title">Portafolio Personal &amp; Centro Web</h3>
+            <div class="tapes">
+              <span class="tag-tape">Frontend &amp; Cloud CI/CD</span>
+              <span class="tag-tape">En producción</span>
+            </div>
+            <p>Diseño, maquetación a medida e implementación desde cero de mi ecosistema web interactivo y adaptable sin plantillas prefabricadas. Arquitectura frontend moderna con diseño responsivo y despliegue continuo automatizado (CI/CD) en Cloudflare Pages conectado a GitHub.</p>
+            <div class="stack">
+              <span><i class="devicon-html5-plain colored"></i> HTML5</span>
+              <span><i class="devicon-css3-plain colored"></i> CSS3 Responsivo</span>
+              <span><i class="devicon-javascript-plain colored"></i> JavaScript ES6+</span>
+              <span><i class="devicon-cloudflare-plain colored"></i> Cloudflare Pages</span>
+              <span><i class="devicon-github-original"></i> GitHub CI/CD</span>
+            </div>
+            <div class="program-actions">
+              <a href="https://github.com/IrisChaConRomero/web-personal-cloudflare" target="_blank" rel="noopener noreferrer" class="btn btn-pixel btn-sm"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span></a>
+            </div>
           </div>
         </article>
 
-        <!-- Experimentos -->
-        <article class="project-card" id="project-experimentos">
-          <div class="project-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
-            </svg>
-          </div>
-          <span class="project-tag">Código Abierto</span>
-          <p class="project-title">Laboratorio &amp; Prototipos</p>
-          <p class="project-desc">
-            Prototipos funcionales, consumo de APIs REST y módulos de código libre explorando nuevas librerías del ecosistema.
-          </p>
-          <div class="project-stack">
-            <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
-            <span><i class="devicon-python-plain colored"></i> Python</span>
-            <span>REST APIs</span>
-          </div>
-        </article>
-
-        <!-- Prácticas de despliegue -->
-        <article class="project-card" id="project-despliegue">
-          <div class="project-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
-            </svg>
-          </div>
-          <span class="project-tag">Cloud &amp; DevOps</span>
-          <p class="project-title">Infraestructura &amp; Despliegue</p>
-          <p class="project-desc">
-            Configuraciones multi-contenedor con Docker, variables de entorno seguras y CI/CD en Cloudflare Pages y Render.
-          </p>
-          <div class="project-stack">
-            <span><i class="devicon-docker-plain colored"></i> Docker</span>
-            <span><i class="devicon-cloudflare-plain colored"></i> Cloudflare</span>
-            <span>Render</span>
-          </div>
-        </article>
-
-        <!-- Automatizaciones y Scripts -->
-        <article class="project-card" id="project-automation">
-          <div class="project-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
-            </svg>
-          </div>
-          <span class="project-tag">Workflows</span>
-          <p class="project-title">Automatización &amp; CLI</p>
-          <p class="project-desc">
-            Desarrollo de scripts en Python y Bash, tareas programadas y herramientas de línea de comandos para optimizar flujos técnicos.
-          </p>
-          <div class="project-stack">
-            <span><i class="devicon-python-plain colored"></i> Python</span>
-            <span><i class="devicon-bash-plain"></i> Bash</span>
-            <span><i class="devicon-linux-plain"></i> Linux CLI</span>
-          </div>
-        </article>
-
+        <!-- Proyectos menores -->
+        <div class="mini-grid">
+          <article class="mini-card reveal" id="project-experimentos">
+            <span class="tag-tape tag-sm">Código Abierto</span>
+            <h3>Laboratorio &amp; Prototipos</h3>
+            <p>Prototipos funcionales, consumo de APIs REST y módulos de código libre explorando nuevas librerías del ecosistema.</p>
+            <div class="stack stack-sm">
+              <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+              <span><i class="devicon-python-plain colored"></i> Python</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+          <article class="mini-card reveal" id="project-despliegue">
+            <span class="tag-tape tag-sm">Cloud &amp; DevOps</span>
+            <h3>Infraestructura &amp; Despliegue</h3>
+            <p>Configuraciones multi-contenedor con Docker, variables de entorno seguras y CI/CD en Cloudflare Pages y Render.</p>
+            <div class="stack stack-sm">
+              <span><i class="devicon-docker-plain colored"></i> Docker</span>
+              <span><i class="devicon-cloudflare-plain colored"></i> Cloudflare</span>
+              <span>Render</span>
+            </div>
+          </article>
+          <article class="mini-card reveal" id="project-automation">
+            <span class="tag-tape tag-sm">Workflows</span>
+            <h3>Automatización &amp; CLI</h3>
+            <p>Desarrollo de scripts en Python y Bash, tareas programadas y herramientas de línea de comandos para optimizar flujos técnicos.</p>
+            <div class="stack stack-sm">
+              <span><i class="devicon-python-plain colored"></i> Python</span>
+              <span><i class="devicon-bash-plain"></i> Bash</span>
+              <span><i class="devicon-linux-plain"></i> Linux CLI</span>
+            </div>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== CONTACTO Y REDES ===== -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <div class="section-label">Contacto &amp; Redes</div>
-      <h2 class="section-title centered">¡Gracias por visitar mi espacio!</h2>
-      <p class="contact-subtitle">
-        Si te interesa mi perfil técnico, quieres colaborar en un proyecto o tienes una oportunidad laboral, estaré encantada de conversar.
-      </p>
+    <!-- ===== CONTACTO (oscuro) ===== -->
+    <section class="contact section-dark torn torn-top-only" id="contact">
+      <div class="container contact-inner">
+        <div class="pixels pixels-contact" aria-hidden="true"></div>
+        <span class="eyebrow">Contacto &amp; Redes</span>
+        <h2 class="section-title contact-title">¡Gracias por visitar <span class="gradient-text">mi espacio!</span></h2>
+        <p class="section-sub">Si te interesa mi perfil técnico, quieres colaborar en un proyecto o tienes una oportunidad laboral, estaré encantada de conversar.</p>
+        <a href="mailto:irischaconromero@gmail.com" class="btn btn-pixel btn-lg"><svg class="icon"><use href="#i-mail"/></svg><span>irischaconromero@gmail.com</span></a>
 
-      <div class="social-buttons">
-        <a href="mailto:irischaconromero@gmail.com" class="social-btn email" id="btn-email" aria-label="Email">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="social-svg-icon" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
-          </svg>
-        </a>
-        <a href="https://www.linkedin.com/in/irischaconromero/" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" id="btn-linkedin" aria-label="LinkedIn">
-          <img src="https://raw.githubusercontent.com/IrisChaConRomero/IrisChaConRomero/main/icons/linkedin_icon.png" alt="LinkedIn" class="social-img-icon" />
-        </a>
-        <a href="https://github.com/IrisChaConRomero" target="_blank" rel="noopener noreferrer" class="social-btn github" id="btn-github" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="social-svg-icon" aria-hidden="true">
-            <path fill="currentColor" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.09.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.342-3.369-1.342-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.004.07 1.532 1.031 1.532 1.031.892 1.529 2.341 1.087 2.912.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.58 9.58 0 0 1 2.504.337c1.909-1.294 2.748-1.025 2.748-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.338 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .268.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
-          </svg>
-        </a>
-        <a href="https://www.instagram.com/iris_chrm/" target="_blank" rel="noopener noreferrer" class="social-btn instagram" id="btn-instagram" aria-label="Instagram">
-          <img src="https://raw.githubusercontent.com/IrisChaConRomero/IrisChaConRomero/main/icons/Instagram_icon.png" alt="Instagram" class="social-img-icon" />
-        </a>
-        <a href="https://web-personal-cloudflare-tjs.pages.dev/" target="_blank" rel="noopener noreferrer" class="social-btn web" id="btn-web" aria-label="Sitio Web">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="social-svg-icon" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
-          </svg>
-        </a>
+        <div class="social-buttons">
+          <a href="mailto:irischaconromero@gmail.com" class="social-btn" aria-label="Email"><svg><use href="#i-mail"/></svg><span>Email</span></a>
+          <a href="https://www.linkedin.com/in/irischaconromero/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+          <a href="https://github.com/IrisChaConRomero" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub"><svg><use href="#i-github"/></svg><span>GitHub</span></a>
+          <a href="https://www.instagram.com/iris_chrm/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><svg><use href="#i-instagram"/></svg><span>Instagram</span></a>
+          <a href="https://web-personal-cloudflare-tjs.pages.dev/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Sitio Web"><svg><use href="#i-globe"/></svg><span>Web</span></a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- ===== PIE DE PÁGINA ===== -->
   <footer class="footer">
-    <div class="container">
-      <p class="footer-text">
-        © 2026 Iris Chacón Romero · Full Stack Developer · Python · Django · React · Arquitectura &amp; Despliegue Cloud
-      </p>
+    <div class="container footer-inner">
+      <a href="#hero" class="nav-logo footer-logo"><span class="logo-strong">IRIS</span><span class="logo-light">Chacón</span></a>
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="#why">Especialización</a>
+        <a href="#about">Sobre mí</a>
+        <a href="#modules">Módulos</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <p class="footer-text">© 2026 Iris Chacón Romero · Full Stack Developer · Python · Django · React · Arquitectura &amp; Despliegue Cloud</p>
     </div>
   </footer>
 
   <!-- ===== MODAL MEMORIA TÉCNICA TALENTPULSE ===== -->
-  <div class="modal-overlay" id="master-modal" aria-hidden="true">
-    <div class="modal-card modal-card-memoria">
+  <div class="modal-overlay" id="master-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
       <button class="modal-close" id="modal-close-btn" aria-label="Cerrar modal">&times;</button>
 
       <div class="modal-header">
-        <span class="modal-badge">Memoria Técnica Oficial · Proyecto Final de Máster (APROBADO)</span>
-        <h2>TalentPulse</h2>
+        <span class="tag-tape">Memoria Técnica Oficial · Proyecto Final de Máster (APROBADO)</span>
+        <h2 id="modal-title">Talent<span class="gradient-text">Pulse</span></h2>
         <p class="modal-subtitle">Plataforma de Gestión del Talento, Evaluaciones 360° y Objetivos (OKRs)</p>
         <div class="memoria-meta-grid">
-          <div class="memoria-meta-item">
-            <span class="memoria-meta-label">Autora</span>
-            <span class="memoria-meta-value">Iris Chacón Romero</span>
-          </div>
-          <div class="memoria-meta-item">
-            <span class="memoria-meta-label">Programa</span>
-            <span class="memoria-meta-value">Máster en Desarrollo Full Stack · Conquer Blocks</span>
-          </div>
-          <div class="memoria-meta-item">
-            <span class="memoria-meta-label">Stack Principal</span>
-            <span class="memoria-meta-value">Django 5 · DRF · React 18 · Vite · PostgreSQL · Docker</span>
-          </div>
-          <div class="memoria-meta-item">
-            <span class="memoria-meta-label">Producción (Live Demo)</span>
-            <a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="memoria-meta-link">talentpulse-frontend-9p4e.onrender.com &nearr;</a>
-          </div>
+          <div class="memoria-meta-item"><span class="memoria-meta-label">Autora</span><span class="memoria-meta-value">Iris Chacón Romero</span></div>
+          <div class="memoria-meta-item"><span class="memoria-meta-label">Programa</span><span class="memoria-meta-value">Máster en Desarrollo Full Stack · Conquer Blocks</span></div>
+          <div class="memoria-meta-item"><span class="memoria-meta-label">Stack Principal</span><span class="memoria-meta-value">Django 5 · DRF · React 18 · Vite · PostgreSQL · Docker</span></div>
+          <div class="memoria-meta-item"><span class="memoria-meta-label">Producción (Live Demo)</span><a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="memoria-meta-link">talentpulse-frontend-9p4e.onrender.com &nearr;</a></div>
         </div>
       </div>
 
-      <div class="modal-body memoria-body">
-
-        <!-- 1. Definición del problema y Solución -->
+      <div class="modal-body">
         <section class="memoria-section">
           <h3 class="memoria-section-title"><span>01</span> Definición del Problema y Solución Propuesta</h3>
-          <p>
-            En un alto porcentaje de organizaciones, el seguimiento de objetivos estratégicos (OKRs) y las evaluaciones de desempeño se ejecutan manualmente con hojas de cálculo desconectadas, provocando falta de visibilidad ejecutiva, ciclos de evaluación lentos y ausencia de retroalimentación continua.
-          </p>
-          <p style="margin-top: 0.6rem;">
-            <strong>TalentPulse</strong> centraliza este flujo en una única plataforma Full Stack moderna y accesible:
-          </p>
+          <p>En un alto porcentaje de organizaciones, el seguimiento de objetivos estratégicos (OKRs) y las evaluaciones de desempeño se ejecutan manualmente con hojas de cálculo desconectadas, provocando falta de visibilidad ejecutiva, ciclos de evaluación lentos y ausencia de retroalimentación continua.</p>
+          <p><strong>TalentPulse</strong> centraliza este flujo en una única plataforma Full Stack moderna y accesible:</p>
           <ul class="modal-highlights">
             <li><strong>Gestión de Objetivos OKRs:</strong> Actualización de métricas en tiempo real con recálculo automático en el ORM (<code>calculate_progress()</code>) y estados dinámicos (<code>IN_PROGRESS</code>, <code>COMPLETED</code>, <code>AT_RISK</code>).</li>
             <li><strong>Evaluaciones de Desempeño 360°:</strong> Valoración ponderada de competencias cuantitativas (Liderazgo, Trabajo en Equipo, Habilidades Técnicas) y feedback cualitativo.</li>
@@ -630,95 +543,44 @@
           </ul>
         </section>
 
-        <!-- 2. Aportación y Eficiencia -->
         <section class="memoria-section">
           <h3 class="memoria-section-title"><span>02</span> Reflexión: Aportación y Eficiencia Operativa</h3>
-          <p>
-            La plataforma transforma flujos analógicos dispersos en procesos digitales automatizados mediante agregación analítica en tiempo real con consultas optimizadas (<code>Count</code> y <code>Avg</code> en Django ORM):
-          </p>
+          <p>La plataforma transforma flujos analógicos dispersos en procesos digitales automatizados mediante agregación analítica en tiempo real con consultas optimizadas (<code>Count</code> y <code>Avg</code> en Django ORM):</p>
           <div class="memoria-table-wrap">
             <table class="memoria-table">
-              <thead>
-                <tr>
-                  <th>Proceso</th>
-                  <th>Método Tradicional</th>
-                  <th>Con TalentPulse</th>
-                  <th>Impacto</th>
-                </tr>
-              </thead>
+              <thead><tr><th>Proceso</th><th>Método Tradicional</th><th>Con TalentPulse</th><th>Impacto</th></tr></thead>
               <tbody>
-                <tr>
-                  <td><strong>Evaluaciones 360°</strong></td>
-                  <td>2 a 3 semanas manuales</td>
-                  <td>Inmediata tras aprobación digital</td>
-                  <td><span class="memoria-pill-mint">85% ahorro de tiempo</span></td>
-                </tr>
-                <tr>
-                  <td><strong>Recálculo de OKRs</strong></td>
-                  <td>Manual semanal (~5h/mes)</td>
-                  <td>Automático instantáneo en BD</td>
-                  <td><span class="memoria-pill-mint">100% automatización</span></td>
-                </tr>
-                <tr>
-                  <td><strong>Feedback de Equipo</strong></td>
-                  <td>Anual / Semestral</td>
-                  <td>Tiempo real en 3 clics</td>
-                  <td><span class="memoria-pill-mint">Mayor compromiso</span></td>
-                </tr>
+                <tr><td><strong>Evaluaciones 360°</strong></td><td>2 a 3 semanas manuales</td><td>Inmediata tras aprobación digital</td><td><span class="pill">85% ahorro de tiempo</span></td></tr>
+                <tr><td><strong>Recálculo de OKRs</strong></td><td>Manual semanal (~5h/mes)</td><td>Automático instantáneo en BD</td><td><span class="pill">100% automatización</span></td></tr>
+                <tr><td><strong>Feedback de Equipo</strong></td><td>Anual / Semestral</td><td>Tiempo real en 3 clics</td><td><span class="pill">Mayor compromiso</span></td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <!-- 3. Arquitectura y Tecnologías -->
         <section class="memoria-section">
           <h3 class="memoria-section-title"><span>03</span> Arquitectura y Tecnologías Utilizadas</h3>
           <div class="memoria-cards-grid">
-            <div class="memoria-mini-card">
-              <h4>Backend (Django 5 &amp; DRF)</h4>
-              <p>API RESTful desacoplada con ViewSets, paginación y serializadores tipados. Modelo <code>CustomUser (AbstractUser)</code> con roles, departamentos y protección CORS.</p>
-            </div>
-            <div class="memoria-mini-card">
-              <h4>Frontend (React 18 &amp; Vite 6)</h4>
-              <p>Aplicación SPA modular sin recargas, cliente HTTP Axios con interceptores de Token, estado global con <code>AuthContext</code> y diseño CSS3 Glassmorphic responsivo.</p>
-            </div>
-            <div class="memoria-mini-card">
-              <h4>DevOps &amp; Cloud</h4>
-              <p>Base de datos relacional SQLite/PostgreSQL, contenerización multi-servicio con Docker &amp; Docker Compose y despliegue automatizado en Render.</p>
-            </div>
+            <div class="memoria-mini-card"><h4>Backend (Django 5 &amp; DRF)</h4><p>API RESTful desacoplada con ViewSets, paginación y serializadores tipados. Modelo <code>CustomUser (AbstractUser)</code> con roles, departamentos y protección CORS.</p></div>
+            <div class="memoria-mini-card"><h4>Frontend (React 18 &amp; Vite 6)</h4><p>Aplicación SPA modular sin recargas, cliente HTTP Axios con interceptores de Token, estado global con <code>AuthContext</code> y diseño CSS3 Glassmorphic responsivo.</p></div>
+            <div class="memoria-mini-card"><h4>DevOps &amp; Cloud</h4><p>Base de datos relacional SQLite/PostgreSQL, contenerización multi-servicio con Docker &amp; Docker Compose y despliegue automatizado en Render.</p></div>
           </div>
         </section>
 
-        <!-- 4. Matriz de Roles RBAC -->
         <section class="memoria-section">
           <h3 class="memoria-section-title"><span>04</span> Control de Acceso Basado en Roles (RBAC)</h3>
           <div class="memoria-table-wrap">
             <table class="memoria-table">
-              <thead>
-                <tr>
-                  <th>Rol</th>
-                  <th>Alcance y Acciones Permitidas</th>
-                </tr>
-              </thead>
+              <thead><tr><th>Rol</th><th>Alcance y Acciones Permitidas</th></tr></thead>
               <tbody>
-                <tr>
-                  <td><strong>Administrador / CTO</strong></td>
-                  <td>Consola de Configuración Admin (gestión de usuarios, roles RBAC, presupuestos departamentales y auditoría) y Dashboard Global financiero interdepartamental.</td>
-                </tr>
-                <tr>
-                  <td><strong>Manager / Supervisor</strong></td>
-                  <td>Panel <em>Mi Equipo &amp; KPIs</em> (supervisión departamental y carga de trabajo), asignación de OKRs y creación de evaluaciones 360°.</td>
-                </tr>
-                <tr>
-                  <td><strong>Empleado</strong></td>
-                  <td>Actualización interactiva de resultados clave (sliders de OKRs), consulta de evaluaciones 360°, envío de reconocimientos y espacio Wellness.</td>
-                </tr>
+                <tr><td><strong>Administrador / CTO</strong></td><td>Consola de Configuración Admin (gestión de usuarios, roles RBAC, presupuestos departamentales y auditoría) y Dashboard Global financiero interdepartamental.</td></tr>
+                <tr><td><strong>Manager / Supervisor</strong></td><td>Panel <em>Mi Equipo &amp; KPIs</em> (supervisión departamental y carga de trabajo), asignación de OKRs y creación de evaluaciones 360°.</td></tr>
+                <tr><td><strong>Empleado</strong></td><td>Actualización interactiva de resultados clave (sliders de OKRs), consulta de evaluaciones 360°, envío de reconocimientos y espacio Wellness.</td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <!-- 5. Casos de Uso y Seguridad -->
         <section class="memoria-section">
           <h3 class="memoria-section-title"><span>05</span> Casos de Uso, Seguridad y Suite de Pruebas (QA)</h3>
           <ul class="modal-highlights">
@@ -728,7 +590,7 @@
           </ul>
         </section>
 
-        <div class="modal-tech-stack">
+        <div class="stack modal-stack">
           <span><i class="devicon-python-plain colored"></i> Python 3.13</span>
           <span><i class="devicon-django-plain"></i> Django 5 &amp; DRF</span>
           <span><i class="devicon-react-original colored"></i> React 18</span>
@@ -740,23 +602,17 @@
         </div>
       </div>
 
-      <div class="modal-footer" style="gap: 0.75rem; flex-wrap: wrap;">
-        <a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          <span>Abrir Web en Producción</span>
-          <svg class="btn-icon-svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.25 5.5a.75.75 0 00-.75.75v8.5c0 .414.336.75.75.75h8.5a.75.75 0 00.75-.75v-4a.75.75 0 011.5 0v4A2.25 2.25 0 0112.75 17h-8.5A2.25 2.25 0 012 14.75v-8.5A2.25 2.25 0 014.25 4h5a.75.75 0 010 1.5h-5z" clip-rule="evenodd"/><path fill-rule="evenodd" d="M6.194 12.753a.75.75 0 001.06.053L16.5 4.44v2.81a.75.75 0 001.5 0v-4.5a.75.75 0 00-.75-.75h-4.5a.75.75 0 000 1.5h2.553l-9.056 8.194a.75.75 0 00-.053 1.06z" clip-rule="evenodd"/></svg>
-        </a>
-        <a href="https://github.com/IrisChaConRomero/TalentPulse" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-          <i class="devicon-github-original"></i>
-          <span>Ver en GitHub</span>
-        </a>
+      <div class="modal-footer">
+        <a href="https://talentpulse-frontend-9p4e.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-pixel btn-sm"><span>Abrir Web en Producción</span><svg class="icon"><use href="#i-external"/></svg></a>
+        <a href="https://github.com/IrisChaConRomero/TalentPulse" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span></a>
       </div>
     </div>
   </div>
 
-  <!-- ===== VISOR DE FOTOGRAFÍA AMPLIADA ===== -->
-  <div class="photo-lightbox" id="photo-lightbox" aria-hidden="true" title="Haz clic para volver al tamaño normal">
+  <!-- ===== VISOR DE FOTOGRAFÍA ===== -->
+  <div class="photo-lightbox" id="photo-lightbox" aria-hidden="true" title="Haz clic para cerrar">
     <div class="photo-lightbox-frame">
-      <img src="iris_perfil_real.jpg" alt="Iris Chacón Romero — Full Stack Developer" class="photo-lightbox-img" />
+      <img src="iris_perfil_real.jpg" alt="Iris Chacón Romero — Full Stack Developer" />
     </div>
   </div>
 
