@@ -440,45 +440,125 @@
           </div>
         </article>
 
-        <!-- Proyectos adicionales -->
-        <div class="mini-grid">
-          <article class="mini-card reveal" id="project-finpulse">
-            <span class="tag-tape tag-sm">React · TypeScript</span>
-            <h3>FinPulse TS</h3>
-            <p>Dashboard de control financiero personal con tipado estricto, desglose por categorías, filtros en tiempo real, exportación CSV y tests con Vitest.</p>
-            <div class="stack stack-sm">
+        <!-- FinPulse TS -->
+        <article class="program-card reveal" id="project-finpulse">
+          <div class="program-visual">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>finpulse-ts · src/utils/finance.ts</em></div>
+              <pre class="browser-code"><code><span class="c-k">export interface</span> <span class="c-f">Transaction</span> {
+  id: <span class="c-f">string</span>; title: <span class="c-f">string</span>;
+  amount: <span class="c-f">number</span>; type: <span class="c-s">'income'</span> | <span class="c-s">'expense'</span>;
+}
+
+<span class="c-k">export function</span> <span class="c-f">computeSummary</span>(txs: Transaction[]) {
+  <span class="c-k">const</span> balance = income - expenses;
+  <span class="c-k">return</span> { income, expenses, balance };
+}
+<span class="c-m">// ✓ 5/5 Vitest tests passed · tsc strict</span></code></pre>
+            </div>
+            <div class="pixels pixels-visual" aria-hidden="true"></div>
+          </div>
+          <div class="program-body">
+            <span class="sticker-icon sticker-icon-light" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 19h16M7 15v-4M12 15V7M17 15v-6"/></svg>
+            </span>
+            <h3 class="program-title">FinPulse TS · Control Financiero</h3>
+            <div class="tapes">
+              <span class="tag-tape">React 18 · TypeScript</span>
+              <span class="tag-tape">Vitest · CI</span>
+            </div>
+            <p>Dashboard de control financiero personal con tipado estricto en TypeScript, desglose porcentual por categorías, filtros en tiempo real, persistencia local y exportación a CSV.</p>
+            <div class="stack">
               <span><i class="devicon-react-original colored"></i> React 18</span>
               <span><i class="devicon-typescript-plain colored"></i> TypeScript</span>
               <span><i class="devicon-vitejs-plain colored"></i> Vite</span>
               <span>Vitest</span>
+              <span>GitHub Actions</span>
             </div>
-            <a href="https://github.com/IrisChaConRomero/finpulse-ts" target="_blank" rel="noopener noreferrer" class="mini-card-link"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span><svg class="icon"><use href="#i-arrow"/></svg></a>
-          </article>
-          <article class="mini-card reveal" id="project-bookingflow">
-            <span class="tag-tape tag-sm">Backend · API REST</span>
-            <h3>BookingFlow API</h3>
-            <p>API RESTful para gestión de salas y reservas con autenticación JWT, prevención de solapamientos, permisos por rol, Swagger y Docker.</p>
-            <div class="stack stack-sm">
+            <div class="program-actions">
+              <a href="https://github.com/IrisChaConRomero/finpulse-ts" target="_blank" rel="noopener noreferrer" class="btn btn-pixel btn-sm"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- BookingFlow API -->
+        <article class="program-card program-card-reverse reveal" id="project-bookingflow">
+          <div class="program-visual">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>bookingflow-api · bookings/serializers.py</em></div>
+              <pre class="browser-code"><code><span class="c-k">class</span> <span class="c-f">BookingSerializer</span>(ModelSerializer):
+    <span class="c-k">def</span> <span class="c-f">validate</span>(self, attrs):
+        overlap = Booking.objects.filter(
+            room=room, status=<span class="c-s">"CONFIRMED"</span>,
+            starts_at__lt=ends_at, ends_at__gt=starts_at
+        ).exists()
+        <span class="c-k">if</span> overlap: <span class="c-k">raise</span> ValidationError(...)
+
+<span class="c-m"># JWT Auth · Swagger /api/docs/ · Docker</span>
+<span class="c-m"># ✓ 4/4 APITestCase passed</span></code></pre>
+            </div>
+            <div class="pixels pixels-visual" aria-hidden="true"></div>
+          </div>
+          <div class="program-body">
+            <span class="sticker-icon sticker-icon-light" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></g></svg>
+            </span>
+            <h3 class="program-title">BookingFlow API · Reservas &amp; JWT</h3>
+            <div class="tapes">
+              <span class="tag-tape">Backend · API REST</span>
+              <span class="tag-tape">JWT · OpenAPI · Docker</span>
+            </div>
+            <p>API RESTful en Django REST Framework para gestión de salas y reservas con autenticación JWT, prevención de solapamientos horarios, permisos por rol, documentación Swagger y Docker Compose.</p>
+            <div class="stack">
+              <span><i class="devicon-python-plain colored"></i> Python</span>
               <span><i class="devicon-django-plain"></i> Django DRF</span>
               <span>JWT</span>
+              <span>OpenAPI / Swagger</span>
               <span><i class="devicon-docker-plain colored"></i> Docker</span>
-              <span>OpenAPI</span>
             </div>
-            <a href="https://github.com/IrisChaConRomero/bookingflow-api" target="_blank" rel="noopener noreferrer" class="mini-card-link"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span><svg class="icon"><use href="#i-arrow"/></svg></a>
-          </article>
-          <article class="mini-card reveal" id="project-sitecheck">
-            <span class="tag-tape tag-sm">Automatización · CLI</span>
-            <h3>sitecheck-cli</h3>
-            <p>Herramienta de línea de comandos en Python sin dependencias externas para monitorizar disponibilidad HTTP, latencia y expiración SSL.</p>
-            <div class="stack stack-sm">
+            <div class="program-actions">
+              <a href="https://github.com/IrisChaConRomero/bookingflow-api" target="_blank" rel="noopener noreferrer" class="btn btn-pixel btn-sm"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- sitecheck-cli -->
+        <article class="program-card reveal" id="project-sitecheck">
+          <div class="program-visual">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>sitecheck-cli · terminal</em></div>
+              <pre class="browser-code"><code><span class="c-m">$</span> sitecheck https://irischacon.pages.dev/
+ESTADO | HTTP | LATENCIA   | SSL     | URL
+OK     | 200  | 42.5 ms    | 84d     | https://...
+
+<span class="c-k">def</span> <span class="c-f">check_url</span>(url: <span class="c-f">str</span>) -> CheckResult:
+    <span class="c-m"># Valida HTTP status, latencia y TLS/SSL</span>
+<span class="c-m"># ✓ 3/3 unittest passed · 0 dependencias</span></code></pre>
+            </div>
+            <div class="pixels pixels-visual" aria-hidden="true"></div>
+          </div>
+          <div class="program-body">
+            <span class="sticker-icon sticker-icon-light" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></g></svg>
+            </span>
+            <h3 class="program-title">sitecheck-cli · Monitor HTTP &amp; SSL</h3>
+            <div class="tapes">
+              <span class="tag-tape">Python · CLI</span>
+              <span class="tag-tape">0 Dependencias · CI</span>
+            </div>
+            <p>Herramienta de línea de comandos en Python puro para comprobar disponibilidad HTTP, latencia en milisegundos y caducidad de certificados SSL, con salida en tabla o JSON para pipelines CI/CD.</p>
+            <div class="stack">
               <span><i class="devicon-python-plain colored"></i> Python</span>
               <span>CLI</span>
+              <span>SSL / HTTP</span>
               <span>unittest</span>
-              <span>CI/CD</span>
+              <span>GitHub Actions</span>
             </div>
-            <a href="https://github.com/IrisChaConRomero/sitecheck-cli" target="_blank" rel="noopener noreferrer" class="mini-card-link"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span><svg class="icon"><use href="#i-arrow"/></svg></a>
-          </article>
-        </div>
+            <div class="program-actions">
+              <a href="https://github.com/IrisChaConRomero/sitecheck-cli" target="_blank" rel="noopener noreferrer" class="btn btn-pixel btn-sm"><svg class="icon"><use href="#i-github"/></svg><span>Ver en GitHub</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
