@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Fortaleza Chacón" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>Fortaleza Chacón · Caballeros, Arqueros y Dragones | Iris Chacón</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <style>:root{--paper: #f4efe6;--paper-2: #faf7f1;--paper-3: #ece6da;--ink: #161616;--ink-3: #6b6760;--black: #050505;--orange: #ff4000;--amber: #ffbf00;--grad: linear-gradient(60deg, #ff4000 0%, #ff7a00 45%, #ffbf00 100%);--font-display: "Funnel Display", system-ui, sans-serif;--font-body: "Funnel Sans", system-ui, sans-serif;--font-mono: "JetBrains Mono", ui-monospace, monospace;--pixels: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5' shape-rendering='crispEdges'%3E%3Crect x='2' y='0' width='1' height='1' fill='%23ffbf00' fill-opacity='.65'/%3E%3Crect x='4' y='0' width='1' height='1' fill='%23ff4000' fill-opacity='.65'/%3E%3Crect x='3' y='1' width='1' height='1' fill='%23ff7a00' fill-opacity='.55'/%3E%3Crect x='1' y='2' width='1' height='1' fill='%23ffbf00' fill-opacity='.5'/%3E%3Crect x='4' y='3' width='1' height='1' fill='%23ff4000' fill-opacity='.65'/%3E%3Crect x='3' y='4' width='1' height='1' fill='%23ffbf00' fill-opacity='.55'/%3E%3C/svg%3E");--noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .25 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}html,body{font-family:var(--font-body);background-color:var(--paper);background-image:var(--noise);color:var(--ink);touch-action:manipulation;overscroll-behavior:none}#app{max-width:1320px;margin:0 auto;padding:max(1rem,env(safe-area-inset-top)) 1.25rem max(1.5rem,env(safe-area-inset-bottom));display:grid;gap:1rem}.hud{position:relative;background:var(--paper-2);border:1.5px solid var(--ink);border-radius:20px;padding:.95rem 1.25rem;box-shadow:5px 5px 0 var(--ink);overflow:hidden}.hud:after{content:"";position:absolute;bottom:0;right:0;width:100px;height:100px;background-image:var(--pixels);background-size:100% 100%;opacity:.45;pointer-events:none}.coin-ico{width:1.05em;height:1.05em;vertical-align:-.16em;display:inline-block;filter:drop-shadow(0 0 4px rgba(250,204,21,.75))}.dragon-ico{width:1.25em;height:1.25em;vertical-align:-.22em;display:inline-block;filter:drop-shadow(0 0 5px rgba(255,64,0,.75))}.dragon-title-ico{width:1.15em;height:1.15em;vertical-align:-.18em;display:inline-block;filter:drop-shadow(0 2px 6px rgba(255,64,0,.65))}.hud-ico{width:1.32em;height:1.32em;vertical-align:-.24em;display:inline-block;filter:drop-shadow(0 0 5px rgba(255,191,0,.65))}.reel-ico{width:46px;height:46px;display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.4))}.mute-btn{border:1px solid rgba(255,255,255,.15);cursor:pointer}.mute-btn:hover{border-color:var(--amber)}.hud-top{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:.85rem;width:100%}h1{font-family:var(--font-display);font-size:1.85rem;font-weight:800;line-height:1}h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.sub{font-size:.88rem;color:var(--ink-3);margin-top:.28rem}.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:.65rem;width:100%;position:relative;z-index:1}.stat{background:var(--black);color:#fff;border-radius:10px;padding:.5rem .6rem;width:100%;text-align:center;box-shadow:2px 2px 0 var(--orange);animation:statFloat 3.4s ease-in-out infinite}.stat:nth-child(2){animation-delay:.4s}.stat:nth-child(3){animation-delay:.8s}.stat:nth-child(4){animation-delay:1.2s}.stat:nth-child(5){animation-delay:1.6s}@keyframes statFloat{0%,to{transform:translateY(0)}50%{transform:translateY(-2.5px)}}.stat-coins{border:2px solid #facc15;background:linear-gradient(160deg,#3b2604,#050505);box-shadow:0 0 18px #facc15b3,2px 2px 0 var(--orange);animation:coinGlow 2s ease-in-out infinite}@keyframes coinGlow{0%,to{box-shadow:0 0 12px #facc1580,2px 2px 0 var(--orange)}50%{box-shadow:0 0 24px #facc15f2,2px 2px 0 var(--amber)}}.stat small{display:flex;align-items:center;justify-content:center;gap:.3rem;font-family:var(--font-display);font-size:.86rem;font-weight:700;color:#f8fafc;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.15rem}.stat strong{font-family:var(--font-display);font-size:1.45rem;color:var(--amber);line-height:1.1}.stat-coins{border:1.5px solid #facc15;background:linear-gradient(160deg,#271a03,#050505);box-shadow:0 0 16px #facc158c,2px 2px 0 var(--orange)}.stat-coins strong{color:#fef08a;font-size:1.6rem;text-shadow:0 0 10px #facc15,0 0 20px #ff7a00}.stat-coins.coin-pop{transform:scale(1.16);box-shadow:0 0 26px #facc15,2px 2px 0 var(--orange)}.game-layout{display:grid;grid-template-columns:1.75fr 1fr;gap:1.1rem;align-items:start}.main-col{display:grid;gap:.9rem;min-width:0}.side-col{display:grid;gap:1rem;min-width:0}.arena-wrap{position:relative;border:2px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:5px 5px 0 var(--orange);background:#09090b}.board-powers{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.5rem .75rem;background:#111114;border-bottom:1px solid rgba(255,191,0,.22)}.power-btn{display:inline-flex;align-items:center;gap:.5rem;padding:.42rem .9rem;font-family:var(--font-display);font-weight:700;font-size:.95rem;color:#fff;background:#1e293b;border:1.5px solid #475569;border-radius:999px;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,opacity .2s ease}.power-btn:disabled{opacity:.4;cursor:not-allowed}.power-btn.ready{background:var(--grad);border-color:#fef08a;box-shadow:0 0 12px #ffbf00a6;animation:pulsePower 1.4s infinite}.power-btn.ready:hover{transform:translateY(-2px)}.pwr-badge{background:#050505;color:#fef08a;font-family:var(--font-mono);font-size:.72rem;padding:.05rem .42rem;border-radius:999px}@keyframes pulsePower{0%,to{box-shadow:0 0 8px #ffbf0080}50%{box-shadow:0 0 18px #ffbf00f2}}canvas{display:block;width:100%;height:auto;cursor:crosshair;touch-action:none}.overlay{position:absolute;top:0;right:0;bottom:0;left:0;background:#050505d6;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1.5rem;gap:.8rem}.overlay.hidden{display:none}.overlay h2{font-family:var(--font-display);font-size:1.65rem}.overlay h2.game-over-title{font-size:3.1rem;letter-spacing:.08em;color:#ef4444;text-shadow:0 0 22px rgba(239,68,68,.9),4px 4px 0 #000}.overlay .go-score{font-size:1.15rem;color:#fef08a}.overlay .go-best{display:inline-block;margin-top:.35rem;font-size:1.05rem;color:#ffbf00}.overlay p{color:#d4d4d8;max-width:440px;font-size:.96rem}.btn-pixel{--cut: 5px;padding:.8rem 1.5rem;font-family:var(--font-display);font-weight:700;font-size:.96rem;color:#fff;background:var(--grad);border:0;cursor:pointer;clip-path:polygon(0 var(--cut),var(--cut) var(--cut),var(--cut) 0,calc(100% - var(--cut)) 0,calc(100% - var(--cut)) var(--cut),100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--cut)) calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,var(--cut) 100%,var(--cut) calc(100% - var(--cut)),0 calc(100% - var(--cut)))}.unit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}.unit-btn{display:flex;flex-direction:column;align-items:stretch;gap:.4rem;padding:.75rem .8rem;background:var(--paper-2);border:1.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);cursor:pointer;font-family:var(--font-display);text-align:left;transition:transform .15s ease}.unit-btn:hover{transform:translateY(-2px)}.unit-btn.active{background:var(--black);color:#fff;border-color:var(--orange);box-shadow:3px 3px 0 var(--orange)}.unit-head{display:flex;align-items:center;gap:.55rem}.unit-head strong{display:block;font-size:.92rem;line-height:1.15}.u-img{width:50px;height:50px;flex-shrink:0;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}.unit-btn small{font-family:var(--font-mono);font-size:.68rem;opacity:.82;display:block;margin-top:.12rem}.unit-dmg{display:inline-block;margin-top:.25rem;padding:.14rem .48rem;border-radius:7px;font-family:var(--font-display);font-size:.78rem;font-weight:800;letter-spacing:.03em;color:#fef08a;background:#050505;border:1px solid #facc15;text-shadow:0 0 8px rgba(250,204,21,.85),0 0 14px rgba(255,64,0,.6);box-shadow:0 0 8px #facc1559}.unit-cd-bar{height:11px;background:#786e5f47;border:1.5px solid currentColor;border-radius:999px;overflow:hidden;position:relative}.unit-cd-fill{height:100%;width:100%;background:var(--grad);transition:width .08s linear}.unit-status{font-family:var(--font-mono);font-size:.76rem;font-weight:700;color:#16a34a;letter-spacing:.03em;transition:transform .2s ease}.unit-btn.ready-alert .unit-cd-bar{box-shadow:0 0 14px #facc15e6;border-color:#facc15}.unit-btn.ready-alert .unit-status{font-size:.95rem;font-family:var(--font-display);color:#fef08a;background:linear-gradient(90deg,#ff400047,#facc1547);padding:.22rem .5rem;border-radius:8px;text-align:center;text-shadow:0 0 10px #facc15,0 0 20px #ff4000;animation:readyPulse 1.1s ease-in-out infinite}.unit-btn:not(.active).ready-alert .unit-status{background:#050505;border:1px solid #facc15}@keyframes readyPulse{0%,to{opacity:1}50%{opacity:.72}}.unit-btn.cooling .unit-status{color:#ef4444}.pill{display:inline-block;font-family:var(--font-mono);font-size:.72rem;font-weight:700;background:#ffbf0073;padding:.2rem .65rem;border-radius:999px}.slot-card{position:relative;background:linear-gradient(160deg,#1b150c,#09090b);color:#fff;border:2.5px solid #facc15;border-radius:22px;padding:1.35rem 1.3rem;box-shadow:0 0 22px #facc1559,5px 5px 0 var(--orange);display:grid;gap:.75rem;overflow:hidden}.slot-leds{height:6px;border-radius:999px;background:repeating-linear-gradient(90deg,#facc15 0,#facc15 8px,#ff4000 8px,#ff4000 16px,#4ade80 16px,#4ade80 24px);background-size:24px 100%;animation:ledRun .8s linear infinite}@keyframes ledRun{0%{background-position:0 0}to{background-position:24px 0}}.slot-marquee{background:#050505;color:#fef08a;overflow:hidden;padding:.32rem 0;border-radius:8px;border:1.5px solid #facc15;box-shadow:0 0 12px #facc1559}.slot-marquee-track{display:flex;width:max-content;animation:marqueeLtr 14s linear infinite}.slot-marquee:hover .slot-marquee-track{animation-play-state:paused}.slot-marquee-list{display:flex;list-style:none;flex-shrink:0}.slot-marquee-list li{display:inline-flex;align-items:center;gap:.3rem;padding:0 .75rem;font-family:var(--font-mono);font-weight:700;font-size:.72rem;white-space:nowrap;color:#fef08a;text-shadow:0 0 8px rgba(250,204,21,.8),0 0 14px rgba(255,64,0,.55)}.slot-marquee-list li:after{content:"✦";margin-left:1rem;color:var(--orange);font-size:.65rem}@keyframes marqueeLtr{0%{transform:translate(-50%)}to{transform:translate(0)}}.slot-card h2{font-family:var(--font-display);font-size:1.4rem;color:#fef08a;text-shadow:0 0 10px rgba(250,204,21,.6)}.slot-msg{font-size:.9rem;color:#e2e8f0;font-weight:600;min-height:2.5em}.slot-machine{display:flex;flex-direction:column;align-items:stretch;gap:.85rem}.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem;padding:.65rem;background:#000;border:2.5px solid #facc15;border-radius:14px;box-shadow:inset 0 4px 14px #000000e6}.reel{height:68px;display:grid;place-items:center;font-size:2.2rem;background:linear-gradient(180deg,#fffbeb,#fef3c7);border:2px solid #f59e0b;border-radius:10px;box-shadow:inset 0 2px 6px #0003}.slot-btn{width:100%;font-size:1.05rem;padding:.9rem 1.2rem}.reel.spinning{animation:reelSpin .12s linear infinite}@keyframes reelSpin{0%{transform:translateY(-3px) scale(.95)}50%{transform:translateY(3px) scale(1.05)}to{transform:translateY(-3px) scale(.95)}}.slot-btn:disabled{opacity:.45;cursor:not-allowed}.rules-card{position:relative;background:var(--black);color:#e9e6e0;border:1.5px solid var(--ink);border-radius:20px;padding:1.2rem;box-shadow:5px 5px 0 var(--orange);overflow:hidden}.rules-card:after{content:"";position:absolute;top:0;right:0;width:100px;height:100px;background-image:var(--pixels);background-size:100% 100%;opacity:.45;pointer-events:none}.rules-card h2{font-family:var(--font-display);font-size:1.15rem;margin-bottom:.8rem;color:#fff;display:flex;align-items:center;gap:.45rem}.rules-card h2:before{content:"";width:8px;height:8px;background:var(--orange);box-shadow:8px 0 0 var(--amber);margin-right:8px}.rules-stack{display:grid;gap:.65rem;position:relative;z-index:1}.rule{background:#1b1b1b;border:1px solid rgba(255,255,255,.1);border-radius:11px;padding:.75rem .9rem}.rule strong{display:block;font-family:var(--font-display);color:var(--amber);margin-bottom:.2rem;font-size:.9rem}.rule p{font-size:.82rem;color:#a7a29a;line-height:1.4}.rule code{background:#27272a;padding:.05rem .35rem;border-radius:4px;color:#fff;font-family:var(--font-mono)}@media(max-width:960px){.game-layout{grid-template-columns:1fr}}@media(max-width:720px){.stats{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){#app{padding:max(.5rem,env(safe-area-inset-top)) .5rem max(1rem,env(safe-area-inset-bottom));gap:.6rem}.hud{padding:.6rem .65rem;border-radius:14px}.hud-top{gap:.5rem}h1{font-size:1.35rem}.sub{font-size:.74rem;margin-top:.15rem}.stats{gap:.35rem}.stat{padding:.32rem .25rem;border-radius:8px}.stat small{font-size:.66rem;gap:.18rem}.stat strong{font-size:1.05rem}.stat-coins strong{font-size:1.15rem}.arena-wrap{border-radius:14px}.board-powers{padding:.38rem .45rem;gap:.35rem;justify-content:center}.power-btn{padding:.32rem .6rem;font-size:.78rem;gap:.3rem}.unit-grid{gap:.38rem}.unit-btn{padding:.48rem .35rem;border-radius:11px;gap:.28rem}.unit-head{flex-direction:column;text-align:center;gap:.2rem}.u-img{width:36px;height:36px}.unit-head strong{font-size:.76rem}.unit-btn small{font-size:.58rem;line-height:1.2}.unit-btn.ready-alert .unit-status{font-size:.66rem;padding:.15rem .22rem}.unit-status{font-size:.62rem;text-align:center}.overlay h2{font-size:1.25rem}.overlay h2.game-over-title{font-size:2.2rem}.overlay p{font-size:.82rem}.slot-card{padding:.9rem;border-radius:16px;gap:.55rem}.slot-card h2{font-size:1.15rem}.reel{height:54px}.reel-ico{width:36px;height:36px}.slot-btn{padding:.72rem 1rem;font-size:.95rem}}@media(max-width:600px){.unit-grid{grid-template-columns:1fr}}
+</style>
+    
+    <link rel="stylesheet" crossorigin href="/assets/index-B2zHRFMp.css">
+  </head>
+  <body>
+    <!-- Iconos vectoriales de moneda de oro y dragón épico -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <radialGradient id="goldGrad" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#fef9c3"/>
+          <stop offset="50%" stop-color="#facc15"/>
+          <stop offset="100%" stop-color="#b45309"/>
+        </radialGradient>
+        <symbol id="i-coin" viewBox="0 0 32 32">
+          <circle cx="16" cy="16" r="14.5" fill="#713f12"/>
+          <circle cx="16" cy="16" r="13" fill="url(#goldGrad)" stroke="#fef08a" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="9.5" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="2 1.5"/>
+          <ellipse cx="11.5" cy="10.5" rx="3.5" ry="2" fill="#ffffff" opacity="0.55" transform="rotate(-30 11.5 10.5)"/>
+          <text x="16" y="21" text-anchor="middle" font-size="13.5" font-weight="900" fill="#713f12" font-family="system-ui">$</text>
+        </symbol>
+        <symbol id="i-dragon" viewBox="0 0 64 64">
+          <path d="M22 24L4 6l8 22-8 6 20 6z" fill="#ff7a00" stroke="#7c2d12" stroke-width="2"/>
+          <path d="M42 24L60 6l-8 22 8 6-20 6z" fill="#ea580c" stroke="#7c2d12" stroke-width="2"/>
+          <path d="M20 20h24l6 14-18 22-18-22z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2.5"/>
+          <path d="M21 20l-6-13 11 9zm22 0l6-13-11 9z" fill="#facc15" stroke="#78350f" stroke-width="1.5"/>
+          <circle cx="26" cy="30" r="2.8" fill="#fef08a"/><circle cx="38" cy="30" r="2.8" fill="#fef08a"/>
+          <path d="M26 42l6 5 6-5" stroke="#fef08a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="i-castle" viewBox="0 0 32 32">
+          <path d="M4 12h4v-4h4v4h8v-4h4v4h4v16H4z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.8"/>
+          <rect x="12" y="18" width="8" height="10" rx="4" fill="#451a03" stroke="#facc15" stroke-width="1.5"/>
+          <polygon points="16,2 22,7 16,10" fill="#ff4000"/>
+          <line x1="16" y1="2" x2="16" y2="12" stroke="#facc15" stroke-width="1.5"/>
+        </symbol>
+        <symbol id="i-sword" viewBox="0 0 32 32">
+          <path d="M6 26l14-14 4-8-8 4L2 22z" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+          <path d="M26 26L12 12 8 4l8 4 14 14z" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
+          <circle cx="7" cy="25" r="2.5" fill="#facc15"/><circle cx="25" cy="25" r="2.5" fill="#facc15"/>
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 32 32">
+          <polygon points="16,2 20,11 30,12 22,19 24,29 16,24 8,29 10,19 2,12 12,11" fill="url(#goldGrad)" stroke="#713f12" stroke-width="1.6"/>
+        </symbol>
+        <symbol id="i-trophy" viewBox="0 0 32 32">
+          <path d="M8 5h16v8a8 8 0 0 1-16 0z" fill="url(#goldGrad)" stroke="#713f12" stroke-width="1.6"/>
+          <path d="M8 7H4v4a4 4 0 0 0 4 4M24 7h4v4a4 4 0 0 1-4 4" fill="none" stroke="#facc15" stroke-width="2"/>
+          <rect x="13" y="21" width="6" height="5" fill="#ca8a04"/><rect x="10" y="26" width="12" height="3" rx="1" fill="#713f12"/>
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 32 32">
+          <path d="M6 5h20v11c0 7-10 12-10 12S6 23 6 16z" fill="#facc15" stroke="#0f172a" stroke-width="2"/>
+          <path d="M16 7v18M8 14h16" stroke="#dc2626" stroke-width="2.6"/>
+        </symbol>
+        <symbol id="i-bow" viewBox="0 0 32 32">
+          <path d="M10 4c10 7 10 17 0 24" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+          <line x1="10" y1="5" x2="10" y2="27" stroke="#f8fafc" stroke-width="1.3"/>
+          <line x1="6" y1="16" x2="26" y2="16" stroke="#fef08a" stroke-width="2"/>
+          <polygon points="29,16 23,12 23,20" fill="#e2e8f0" stroke="#0f172a" stroke-width="1"/>
+        </symbol>
+        <symbol id="i-ice" viewBox="0 0 32 32">
+          <polygon points="16,2 20,10 29,12 22,18 25,28 16,23 7,28 10,18 3,12 12,10" fill="#0284c7" stroke="#e0f2fe" stroke-width="1.6"/>
+          <polygon points="16,5 19,12 26,16 19,20 16,27 13,20 6,16 13,12" fill="#38bdf8"/>
+          <polygon points="16,9 18,14 23,16 18,18 16,23 14,18 9,16 14,14" fill="#e0f2fe"/>
+        </symbol>
+        <symbol id="i-fire" viewBox="0 0 32 32">
+          <path d="M16 2c5 6 11 10 11 18a11 11 0 0 1-22 0c0-5 3-10 7-13 0 4 2 5 4 5-1-3 0-7 0-10z" fill="#dc2626" stroke="#fef08a" stroke-width="1.4"/>
+          <path d="M16 9c3 4 7 7 7 12a7 7 0 0 1-14 0c0-3 2-6 4-8 0 2 1.5 3 3 3-0.5-2 0-5 0-7z" fill="#ff7a00"/>
+          <path d="M16 16c2 2.5 4 4 4 6.5a4 4 0 0 1-8 0c0-2 1.5-4 4-6.5z" fill="#fef08a"/>
+        </symbol>
+        <symbol id="i-barrier" viewBox="0 0 32 32">
+          <path d="M5 5h22v11c0 8.5-11 13.5-11 13.5S5 24.5 5 16z" fill="#0369a1" stroke="#fef08a" stroke-width="2"/>
+          <path d="M9 9h14v7c0 5.5-7 9-7 9S9 21.5 9 16z" fill="#38bdf8"/>
+          <path d="M16 9v16M9 15h14" stroke="#fef08a" stroke-width="2.2"/>
+        </symbol>
+        <symbol id="i-gem" viewBox="0 0 32 32">
+          <polygon points="9,5 23,5 29,13 16,28 3,13" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.8"/>
+          <polyline points="3,13 29,13 16,28 9,5 23,5 16,28" fill="none" stroke="#bae6fd" stroke-width="1.2"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <div id="app">
+      <header class="hud">
+        <div class="hud-top">
+          <div>
+            <h1>
+              <svg class="hud-ico" aria-hidden="true"><use href="#i-shield"/></svg> Forta<span>leza</span> Chacón
+              <svg class="dragon-title-ico" aria-hidden="true"><use href="#i-dragon"/></svg>
+            </h1>
+            <p class="sub">
+              Defiende tu castillo en 3 carriles, gana <svg class="coin-ico"><use href="#i-coin"/></svg> monedas de oro por cada orco y lanza hechizos.
+            </p>
+          </div>
+          <div class="stats">
+            <div class="stat stat-coins" id="coins-box">
+              <small><svg class="coin-ico"><use href="#i-coin"/></svg> Monedas</small>
+              <strong id="coins-val">2</strong>
+            </div>
+            <div class="stat"><small><svg class="hud-ico"><use href="#i-castle"/></svg> Castillo</small><strong id="hp-val">100%</strong></div>
+            <div class="stat"><small><svg class="hud-ico"><use href="#i-sword"/></svg> Oleada</small><strong id="wave-val">1</strong></div>
+            <div class="stat"><small><svg class="hud-ico"><use href="#i-star"/></svg> Puntos</small><strong id="score-val">0</strong></div>
+            <div class="stat"><small><svg class="hud-ico"><use href="#i-trophy"/></svg> Récord</small><strong id="best-val">0</strong></div>
+            <button id="mute-btn" class="stat mute-btn" type="button" aria-label="Silenciar o activar audio">
+              <small>Audio</small>
+              <strong id="mute-ico">🔊</strong>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="game-layout">
+        <div class="main-col">
+          <main class="arena-wrap">
+            <div class="board-powers" id="board-powers" aria-label="Poderes cargados en el tablero">
+              <button class="power-btn" id="pwr-slow" data-power="slow" type="button" disabled>
+                <svg class="hud-ico"><use href="#i-ice"/></svg> Hielo <span class="pwr-badge" id="cnt-slow">0</span>
+              </button>
+              <button class="power-btn" id="pwr-firestorm" data-power="firestorm" type="button" disabled>
+                <svg class="hud-ico"><use href="#i-fire"/></svg> Fuego <span class="pwr-badge" id="cnt-firestorm">0</span>
+              </button>
+              <button class="power-btn" id="pwr-ready" data-power="ready" type="button" disabled>
+                <svg class="hud-ico"><use href="#i-gem"/></svg> Furia <span class="pwr-badge" id="cnt-ready">0</span>
+              </button>
+            </div>
+            <canvas id="arena" width="780" height="390" aria-label="Tablero de juego de 3 carriles"></canvas>
+            <div class="overlay" id="overlay">
+              <h2 id="overlay-title">
+                🛡️ Defiende la Fortaleza <svg class="dragon-title-ico"><use href="#i-dragon"/></svg>
+              </h2>
+              <p id="overlay-desc">
+                Elige tu tropa abajo y toca cualquier carril (o pulsa <strong>1, 2, 3</strong>). ¡Cada orco derrotado suelta <strong>1</strong> <svg class="coin-ico"><use href="#i-coin"/></svg>!
+              </p>
+              <button id="start-btn" class="btn-pixel" type="button">Iniciar Batalla</button>
+            </div>
+          </main>
+
+          <section class="controls" aria-label="Barra interactiva de unidades">
+            <div class="unit-grid">
+              <button class="unit-btn active" data-unit="archer" type="button">
+                <div class="unit-head">
+                  <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Crect x='16' y='17' width='8' height='22' rx='2.5' fill='%2378350f' transform='rotate(-18 20 26)'/%3E%3Cpath d='M20 26c0-10 6-18 14-18s13 8 13 18v29H20z' fill='%2316a34a' stroke='%23052e16' stroke-width='2.2'/%3E%3Ccircle cx='35' cy='24' r='7.5' fill='%23fed7aa'/%3E%3Cpath d='M23 20l12-12 11 12z' fill='%2314532d' stroke='%23052e16' stroke-width='1.5'/%3E%3Cpath d='M46 11c14 14 14 33 0 47' fill='none' stroke='%23f59e0b' stroke-width='4.5' stroke-linecap='round'/%3E%3Cline x1='36' y1='35' x2='65' y2='35' stroke='%23fef08a' stroke-width='2.6'/%3E%3Cpolygon points='70,35 61,30 61,40' fill='%23f8fafc' stroke='%230f172a' stroke-width='1.2'/%3E%3C/svg%3E" alt="Arquero" class="u-img" />
+                  <div>
+                    <strong><svg class="hud-ico"><use href="#i-bow"/></svg> Arquero</strong>
+                    <small>Vida útil: 65 · Daño: 29%</small>
+                  </div>
+                </div>
+                <div class="unit-cd-bar"><div class="unit-cd-fill" id="cd-archer"></div></div>
+                <span class="unit-status" id="st-archer">⚡ ¡LISTO PARA USAR!</span>
+              </button>
+
+              <button class="unit-btn" data-unit="knight" type="button">
+                <div class="unit-head">
+                  <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 72'%3E%3Cellipse cx='39' cy='41' rx='21' ry='11.5' fill='%23e2e8f0' stroke='%231e293b' stroke-width='2'/%3E%3Cpath d='M22 37h30l-3 13H25z' fill='%23dc2626' stroke='%23facc15' stroke-width='2'/%3E%3Cpath d='M50 35l13-15 8 4-4 13-12 4z' fill='%23f8fafc' stroke='%231e293b' stroke-width='2'/%3E%3Crect x='29' y='19' width='17' height='18' rx='4' fill='%23cbd5e1' stroke='%230f172a' stroke-width='2'/%3E%3Crect x='30' y='6' width='15' height='14' rx='5' fill='%23f8fafc' stroke='%230f172a' stroke-width='2'/%3E%3Cpath d='M29 7c2-6 11-7 15-1z' fill='%23ff4000'/%3E%3Cpath d='M20 22h13v15l-6.5 5-6.5-5z' fill='%23facc15' stroke='%230f172a' stroke-width='2'/%3E%3Cpath d='M26.5 24v14M22 29h9' stroke='%23dc2626' stroke-width='2.4'/%3E%3Cline x1='37' y1='27' x2='82' y2='19' stroke='%2378350f' stroke-width='3.5'/%3E%3Cpolygon points='89,18 76,13 77,24' fill='%23f8fafc' stroke='%230f172a' stroke-width='1.3'/%3E%3C/svg%3E" alt="Caballero con lanza" class="u-img" />
+                  <div>
+                    <strong><svg class="hud-ico"><use href="#i-shield"/></svg> Caballero</strong>
+                    <small>Vida útil: 120 · Daño: 34%</small>
+                  </div>
+                </div>
+                <div class="unit-cd-bar"><div class="unit-cd-fill" id="cd-knight"></div></div>
+                <span class="unit-status" id="st-knight">⚡ ¡LISTO PARA USAR!</span>
+              </button>
+
+              <button class="unit-btn" data-unit="dragon" type="button">
+                <div class="unit-head">
+                  <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 68'%3E%3Cpath d='M36 28L10 6l7 22-10 4 21 7z' fill='%23ff7a00' stroke='%237c2d12' stroke-width='2'/%3E%3Cpath d='M44 26L65 5l-4 19 10 4-17 7z' fill='%23ea580c' stroke='%237c2d12' stroke-width='2'/%3E%3Cpath d='M8 46c9 5 18 3 25-4l17 2c5 6-6 13-19 11-9-1-16-4-23-9z' fill='%23dc2626' stroke='%237f1d1d' stroke-width='2'/%3E%3Cpath d='M42 22h19l9 6-6 8H44z' fill='%23dc2626' stroke='%237f1d1d' stroke-width='2'/%3E%3Cpath d='M45 22l-5-11 10 8zm8 0l-2-11 7 9z' fill='%23facc15'/%3E%3Cpath d='M68 30l12-4-5 7z' fill='%23ffbf00'/%3E%3C/svg%3E" alt="Dragón de fuego" class="u-img" />
+                  <div>
+                    <strong><svg class="dragon-ico"><use href="#i-dragon"/></svg> Dragón</strong>
+                    <small>Vida útil: 190 · Daño: 60%</small>
+                  </div>
+                </div>
+                <div class="unit-cd-bar"><div class="unit-cd-fill" id="cd-dragon"></div></div>
+                <span class="unit-status" id="st-dragon">⚡ ¡LISTO PARA USAR!</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <aside class="side-col">
+          <section class="slot-card" aria-label="Tragaperras de Poderes">
+            <div class="slot-leds" aria-hidden="true"></div>
+            <div class="slot-marquee" aria-label="Información de tirada">
+              <div class="slot-marquee-track">
+                <ul class="slot-marquee-list">
+                  <li><svg class="coin-ico"><use href="#i-coin"/></svg> INSERTE MONEDA</li>
+                  <li><svg class="coin-ico"><use href="#i-coin"/></svg> INSERTE MONEDA</li>
+                  <li><svg class="coin-ico"><use href="#i-coin"/></svg> INSERTE MONEDA</li>
+                </ul>
+                <ul class="slot-marquee-list" aria-hidden="true">
+                  <li><svg class="coin-ico"><use href="#i-coin"/></svg> INSERTE MONEDA</li>
+                  <li><svg class="coin-ico"><use href="#i-coin"/></svg> INSERTE MONEDA</li>
+                  <li><svg class="coin-ico"><use href="#i-coin"/></svg> INSERTE MONEDA</li>
+                </ul>
+              </div>
+            </div>
+            <h2><svg class="hud-ico"><use href="#i-gem"/></svg> Tragaperras de la Fortuna</h2>
+            <p id="hut-msg" class="slot-msg">Empiezas con 2 monedas. ¡Mata orcos para conseguir más y ganar hechizos de 5s!</p>
+            <div class="slot-machine">
+              <div class="reels">
+                <div class="reel" id="reel-0"><svg class="reel-ico"><use href="#i-ice"/></svg></div>
+                <div class="reel" id="reel-1"><svg class="reel-ico"><use href="#i-fire"/></svg></div>
+                <div class="reel" id="reel-2"><svg class="reel-ico"><use href="#i-gem"/></svg></div>
+              </div>
+              <button id="hut-btn" class="btn-pixel slot-btn" type="button">
+                Tirar (2 <svg class="coin-ico"><use href="#i-coin"/></svg>)
+              </button>
+            </div>
+          </section>
+
+          <section class="rules-card" aria-label="Reglas del juego">
+            <h2>Cómo jugar &amp; Reglas</h2>
+            <div class="rules-stack">
+              <div class="rule">
+                <strong>1. Tropas y Barra de Carga</strong>
+                <p>Elige Arquero, Caballero o Dragón según su vida útil y daño. Cuando su barra se ilumine, ¡ya puedes usarlo! Toca un carril o pulsa <code>1</code>, <code>2</code>, <code>3</code>.</p>
+              </div>
+              <div class="rule">
+                <strong>2. Monedas de Oro <svg class="coin-ico"><use href="#i-coin"/></svg></strong>
+                <p>Cada orco eliminado suelta <strong>+1 <svg class="coin-ico"><use href="#i-coin"/></svg></strong> dorada que vuela a tu marcador.</p>
+              </div>
+              <div class="rule">
+                <strong>3. Hechizos de 5 Segundos</strong>
+                <p><svg class="hud-ico"><use href="#i-fire"/></svg> <strong>Fuego</strong> quema 5s, <svg class="hud-ico"><use href="#i-ice"/></svg> <strong>Hielo</strong> congela 5s y <svg class="hud-ico"><use href="#i-gem"/></svg> <strong>Furia</strong> activa un poder de 5s que retiene a los orcos sin poder moverse.</p>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  <script>var Z=Object.defineProperty;var ee=(t,i,s)=>i in t?Z(t,i,{enumerable:!0,configurable:!0,writable:!0,value:s}):t[i]=s;var A=(t,i,s)=>ee(t,typeof i!="symbol"?i+"":i,s);(function(){const i=document.createElement("link").relList;if(i&&i.supports&&i.supports("modulepreload"))return;for(const l of document.querySelectorAll('link[rel="modulepreload"]'))a(l);new MutationObserver(l=>{for(const h of l)if(h.type==="childList")for(const o of h.addedNodes)o.tagName==="LINK"&&o.rel==="modulepreload"&&a(o)}).observe(document,{childList:!0,subtree:!0});function s(l){const h={};return l.integrity&&(h.integrity=l.integrity),l.referrerPolicy&&(h.referrerPolicy=l.referrerPolicy),l.crossOrigin==="use-credentials"?h.credentials="include":l.crossOrigin==="anonymous"?h.credentials="omit":h.credentials="same-origin",h}function a(l){if(l.ep)return;l.ep=!0;const h=s(l);fetch(l.href,h)}})();const L={knight:{kind:"knight",label:"Caballero",hp:120,damage:24,speed:14,range:7,cooldown:2.2},archer:{kind:"archer",label:"Arquero",hp:65,damage:20,speed:11,range:34,cooldown:4.5},dragon:{kind:"dragon",label:"Dragón",hp:190,damage:42,speed:10,range:22,cooldown:9}},te={knight:L.knight.cooldown,archer:L.archer.cooldown,dragon:L.dragon.cooldown},z=2;function U(){return{castleHp:100,maxCastleHp:100,coins:2,score:0,wave:1,elapsed:0,spawnTimer:.9,selectedUnit:"archer",unitCooldowns:{knight:0,archer:0,dragon:0},powers:{slow:0,firestorm:0,ready:0},slowTimer:0,burnTimer:0,barrierTimer:0,allies:[],enemies:[],nextId:1,gameOver:!1}}function G(t,i,s=t.selectedUnit){if(t.gameOver||t.unitCooldowns[s]>0)return!1;const a=L[s];return t.unitCooldowns[s]=a.cooldown,t.allies.push({id:t.nextId++,kind:s,lane:i,x:9,hp:a.hp,maxHp:a.hp,atkTimer:0}),!0}function oe(t,i){const s=1+(t.wave-1)*.18,a=Math.round(70*s);t.enemies.push({id:t.nextId++,lane:i,x:92,hp:a,maxHp:a,damage:Math.round(12*s),speed:9+Math.min(8,t.wave*.7),atkTimer:0,reward:15+t.wave*5})}function ie(t,i=Math.random){if(t.gameOver||t.coins<z)return null;t.coins-=z;const s=i();return s<.34?(t.powers.slow+=1,"slow"):s<.58?(t.powers.firestorm+=1,"firestorm"):s<.78?(t.powers.ready+=1,"ready"):"miss"}function re(t,i){if(t.gameOver||t.powers[i]<=0)return!1;if(t.powers[i]-=1,i==="slow")t.slowTimer=5;else if(i==="firestorm"){t.burnTimer=5;for(const s of t.enemies)s.hp-=35}else i==="ready"&&(t.barrierTimer=5);return!0}function le(t,i,s=Math.random){if(t.gameOver)return;if(t.elapsed+=i,t.wave=1+Math.floor(t.elapsed/20),t.slowTimer=Math.max(0,t.slowTimer-i),t.burnTimer=Math.max(0,t.burnTimer-i),t.barrierTimer=Math.max(0,t.barrierTimer-i),t.unitCooldowns.knight=Math.max(0,t.unitCooldowns.knight-i),t.unitCooldowns.archer=Math.max(0,t.unitCooldowns.archer-i),t.unitCooldowns.dragon=Math.max(0,t.unitCooldowns.dragon-i),t.burnTimer>0)for(const l of t.enemies)l.hp-=16*i;if(t.slowTimer>0)for(const l of t.enemies)l.hp-=12*i;if(t.spawnTimer-=i,t.spawnTimer<=0){const l=Math.min(2,Math.floor(s()*3));oe(t,l),t.spawnTimer=Math.max(.85,2.5-t.wave*.18)}for(const l of t.allies){const h=L[l.kind];l.atkTimer=Math.max(0,l.atkTimer-i);const o=t.enemies.filter(n=>n.lane===l.lane&&n.x>=l.x-2&&n.x-l.x<=h.range).sort((n,r)=>n.x-r.x)[0];o?l.atkTimer<=0&&(o.hp-=h.damage,l.atkTimer=.85):(l.x+=h.speed*i,l.x>=91&&(l.hp=0))}const a=t.barrierTimer>0?0:t.slowTimer>0?.35:1;for(const l of t.enemies){l.atkTimer=Math.max(0,l.atkTimer-i);const h=t.allies.filter(o=>o.lane===l.lane&&o.x<=l.x+2&&l.x-o.x<=7).sort((o,n)=>n.x-o.x)[0];h?l.atkTimer<=0&&(h.hp-=l.damage,l.atkTimer=.9):l.x<=7?(t.castleHp=Math.max(0,t.castleHp-l.damage),l.hp=0,t.castleHp<=0&&(t.gameOver=!0)):l.x-=l.speed*a*i}for(const l of t.enemies)l.hp<=0&&l.x>7&&(t.score+=l.reward,t.coins+=1);t.allies=t.allies.filter(l=>l.hp>0),t.enemies=t.enemies.filter(l=>l.hp>0)}class se{constructor(){A(this,"ctx",null);A(this,"muted",!1);A(this,"musicTimer",null);A(this,"stepIdx",0)}ensureCtx(){if(this.muted)return null;if(!this.ctx){const i=window.AudioContext||window.webkitAudioContext;i&&(this.ctx=new i)}return this.ctx&&this.ctx.state==="suspended"&&this.ctx.resume().catch(()=>{}),this.ctx}toggleMute(){return this.muted=!this.muted,this.muted?this.stopMusic():this.startMusic(),this.muted}isMuted(){return this.muted}tone(i,s,a="triangle",l=.08,h,o=0){const n=this.ensureCtx();if(!n)return;const r=n.currentTime+o,f=n.createOscillator(),c=n.createGain();f.type=a,f.frequency.setValueAtTime(i,r),h&&f.frequency.exponentialRampToValueAtTime(Math.max(30,h),r+s),c.gain.setValueAtTime(.001,r),c.gain.linearRampToValueAtTime(l,r+.015),c.gain.exponentialRampToValueAtTime(.001,r+s),f.connect(c),c.connect(n.destination),f.start(r),f.stop(r+s+.02)}startMusic(){if(this.muted||this.musicTimer!==null)return;this.ensureCtx();const i=[329.6,392,440,523.3,493.9,440,392,329.6,293.7,349.2,392,440,392,349.2,329.6,293.7,329.6,440,523.3,659.3,587.3,523.3,493.9,440,392,329.6,293.7,261.6,293.7,329.6,392,440],s=[110,110,164.8,110,98,98,146.8,98,130.8,130.8,196,130.8,98,110,130.8,146.8];this.musicTimer=window.setInterval(()=>{if(this.muted)return;const a=i[this.stepIdx%i.length],l=s[this.stepIdx%s.length];this.tone(a,.14,"square",.024),this.tone(l,.16,"sawtooth",.032),this.stepIdx%4===0&&this.tone(85,.06,"triangle",.04,35),this.stepIdx++},175)}stopMusic(){this.musicTimer!==null&&(clearInterval(this.musicTimer),this.musicTimer=null)}playCoin(){this.tone(1318.5,.1,"sine",.12,1567.9),this.tone(1760,.18,"sine",.13,2093,.07)}playOrcDeath(){this.tone(170,.16,"sawtooth",.08,65),this.playCoin()}playArrow(){this.tone(920,.12,"triangle",.06,380)}playFire(){this.tone(240,.22,"sawtooth",.07,90),this.tone(420,.18,"triangle",.05,160,.03)}playLance(){this.tone(480,.09,"square",.05,190)}playSlotTick(){this.tone(720,.04,"square",.04,880)}playSlotWin(){[523.25,659.25,783.99,1046.5].forEach((i,s)=>{this.tone(i,.18,"triangle",.1,void 0,s*.08)})}playSlotMiss(){this.tone(260,.16,"sawtooth",.06,150)}playPower(i){i==="slow"?(this.tone(1200,.45,"sine",.1,420),this.tone(1500,.4,"triangle",.08,600,.06)):i==="firestorm"?(this.tone(180,.5,"sawtooth",.11,55),this.tone(360,.4,"sawtooth",.08,110,.05)):[440,554.37,659.25,880].forEach((s,a)=>{this.tone(s,.22,"triangle",.09,void 0,a*.06)})}}const m=new se;function b(t){const i=new Image;return i.src="data:image/svg+xml;utf8,"+encodeURIComponent(t),i}function ne(){return{knight:b(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 76">
+      <defs>
+        <linearGradient id="kSteel" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#ffffff"/><stop offset="45%" stop-color="#cbd5e1"/><stop offset="100%" stop-color="#475569"/>
+        </linearGradient>
+        <linearGradient id="kGold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#fef08a"/><stop offset="100%" stop-color="#b45309"/>
+        </linearGradient>
+        <linearGradient id="kHorse" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#64748b"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="42" cy="67" rx="28" ry="5.5" fill="rgba(0,0,0,0.5)"/>
+      <path d="M15 41c-9 3-13 12-8 18 4-3 8-7 10-12z" fill="#475569" stroke="#0f172a" stroke-width="1.3"/>
+      <path d="M19 48l-5 16h5.5l5-14zm12 2l-2 14h5.5l2-14zm17 0l3 14h5.5l-4-15zm11-4l6 17h5.5l-6-18z" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+      <rect x="13" y="62" width="6" height="3.5" rx="1" fill="#0f172a"/><rect x="29" y="62" width="5.5" height="3.5" rx="1" fill="#0f172a"/>
+      <rect x="51" y="62" width="5.5" height="3.5" rx="1" fill="#0f172a"/><rect x="65" y="61" width="5.5" height="3.5" rx="1" fill="#0f172a"/>
+      <ellipse cx="40" cy="43" rx="22" ry="12" fill="url(#kHorse)" stroke="#0f172a" stroke-width="2"/>
+      <path d="M22 39h32l-3.5 14H25.5z" fill="#b91c1c" stroke="url(#kGold)" stroke-width="2.2"/>
+      <path d="M51 37l14-16 9 4-4 14-13 4z" fill="url(#kHorse)" stroke="#0f172a" stroke-width="2"/>
+      <path d="M56 22l7-6 2.5 7z" fill="url(#kGold)" stroke="#78350f" stroke-width="1"/>
+      <circle cx="64" cy="25.5" r="1.6" fill="#0f172a"/>
+      <rect x="29" y="20" width="18" height="19" rx="4" fill="url(#kSteel)" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="38" cy="24" r="5" fill="url(#kGold)" stroke="#0f172a" stroke-width="1.4"/>
+      <rect x="30" y="6" width="16" height="15" rx="5" fill="url(#kSteel)" stroke="#0f172a" stroke-width="2"/>
+      <rect x="34" y="11" width="11" height="3.5" rx="1" fill="#0f172a"/>
+      <line x1="36" y1="12.7" x2="43" y2="12.7" stroke="#38bdf8" stroke-width="1.5"/>
+      <path d="M29 7c3-7 12-7 16-1-3 2.5-9 2.5-16 1z" fill="#ff4000" stroke="#7f1d1d" stroke-width="1.1"/>
+      <path d="M19 23h14v16l-7 5.5-7-5.5z" fill="url(#kGold)" stroke="#0f172a" stroke-width="2"/>
+      <path d="M26 25v15M21 30.5h10" stroke="#dc2626" stroke-width="2.6"/>
+      <line x1="38" y1="28" x2="86" y2="19" stroke="#78350f" stroke-width="3.6"/>
+      <polygon points="76,21 65,26 67,18" fill="#ff4000"/>
+      <polygon points="94,18 80,12 81,25" fill="url(#kSteel)" stroke="#0f172a" stroke-width="1.3"/>
+    </svg>`),archer:b(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 76">
+      <ellipse cx="36" cy="68" rx="18" ry="4.5" fill="rgba(0,0,0,0.5)"/>
+      <rect x="25" y="55" width="7" height="11" rx="2" fill="#451a03" stroke="#1c1917" stroke-width="1.4"/>
+      <rect x="38" y="55" width="7" height="11" rx="2" fill="#451a03" stroke="#1c1917" stroke-width="1.4"/>
+      <rect x="16" y="18" width="8.5" height="23" rx="2.5" fill="#78350f" stroke="#451a03" stroke-width="1.6" transform="rotate(-18 20 28)"/>
+      <line x1="15" y1="12" x2="19" y2="21" stroke="#fef08a" stroke-width="2.3"/>
+      <line x1="19" y1="11" x2="22" y2="20" stroke="#ff7a00" stroke-width="2.3"/>
+      <path d="M20 27c0-11 7-19 15-19s14 8 14 19v31H20z" fill="#15803d" stroke="#052e16" stroke-width="2.2"/>
+      <path d="M24 36h21v20H24z" fill="#166534"/>
+      <path d="M24 54h21" stroke="#facc15" stroke-width="2.2"/>
+      <rect x="24" y="42" width="21" height="5" fill="#78350f" stroke="#451a03" stroke-width="1"/>
+      <rect x="32.5" y="42" width="4.5" height="5" fill="#facc15"/>
+      <circle cx="36" cy="25" r="7.5" fill="#fed7aa" stroke="#7c2d12" stroke-width="1.2"/>
+      <circle cx="39" cy="24" r="1.7" fill="#0f172a"/>
+      <path d="M23 21l13-13 12 13-5 2c-5-2-10-2-15 0z" fill="#14532d" stroke="#052e16" stroke-width="1.6"/>
+      <path d="M48 11c15 15 15 35 0 50" fill="none" stroke="#f59e0b" stroke-width="4.8" stroke-linecap="round"/>
+      <path d="M48 13c12 13 12 33 0 46" fill="none" stroke="#fef08a" stroke-width="1.5"/>
+      <line x1="48" y1="12" x2="48" y2="60" stroke="#f8fafc" stroke-width="1.6"/>
+      <line x1="36" y1="36" x2="68" y2="36" stroke="#fef08a" stroke-width="2.8"/>
+      <polygon points="74,36 64,30.5 64,41.5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+    </svg>`),dragon:b(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 72">
+      <ellipse cx="44" cy="64" rx="23" ry="5" fill="rgba(0,0,0,0.5)"/>
+      <path d="M37 29L10 6l7 23-10 4 22 7z" fill="#ff7a00" stroke="#7c2d12" stroke-width="2"/>
+      <path d="M18 14l15 15M14 23l17 8" stroke="#fef08a" stroke-width="1.3" opacity="0.75"/>
+      <path d="M45 27L67 5l-4 20 11 4-18 7z" fill="#ea580c" stroke="#7c2d12" stroke-width="2"/>
+      <path d="M8 48c10 5 19 3 26-4l18 2c5 6-6 14-20 12-9-1-17-4-24-10z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2.2"/>
+      <path d="M33 50c5 2.5 12 2.5 17-1" stroke="#facc15" stroke-width="2.4" fill="none"/>
+      <path d="M43 22h20l10 7-6 8H45z" fill="#b91c1c" stroke="#450a0a" stroke-width="2.2"/>
+      <path d="M46 22l-5-12 10 9zm9 0l-2-12 8 10z" fill="#facc15" stroke="#78350f" stroke-width="1"/>
+      <circle cx="59" cy="28" r="2.6" fill="#fef08a"/><circle cx="59.7" cy="28" r="1.1" fill="#7f1d1d"/>
+      <path d="M70 31l14-5-6 8z" fill="#ffbf00"/>
+    </svg>`),enemy:b(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 76">
+      <ellipse cx="38" cy="68" rx="19" ry="4.5" fill="rgba(0,0,0,0.55)"/>
+      <rect x="25" y="54" width="8.5" height="11" rx="2" fill="#27272a" stroke="#09090b" stroke-width="1.5"/>
+      <rect x="42.5" y="54" width="8.5" height="11" rx="2" fill="#27272a" stroke="#09090b" stroke-width="1.5"/>
+      <rect x="21" y="27" width="34" height="31" rx="7" fill="#3f6212" stroke="#1a2e05" stroke-width="2.4"/>
+      <path d="M24 31h28l-3 14H27z" fill="#3f3f46" stroke="#09090b" stroke-width="1.6"/>
+      <rect x="21" y="45" width="34" height="5" fill="#451a03" stroke="#09090b" stroke-width="1.2"/>
+      <circle cx="38" cy="47.5" r="3.2" fill="#e2e8f0" stroke="#09090b" stroke-width="1"/>
+      <path d="M12 30l10-8 5 12-12 2z" fill="#52525b" stroke="#09090b" stroke-width="1.8"/>
+      <path d="M64 30l-10-8-5 12 12 2z" fill="#52525b" stroke="#09090b" stroke-width="1.8"/>
+      <circle cx="38" cy="19" r="12" fill="#65a30d" stroke="#1a2e05" stroke-width="2.4"/>
+      <path d="M25 14l-9-11 12 7zm26 0l9-11-12 7z" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="33" cy="18" r="2.6" fill="#ef4444"/><circle cx="43" cy="18" r="2.6" fill="#ef4444"/>
+      <path d="M29 26.5h18" stroke="#1a2e05" stroke-width="2.6"/>
+      <polygon points="30,26.5 32.5,20 35,26.5" fill="#fef9c3"/><polygon points="41,26.5 43.5,20 46,26.5" fill="#fef9c3"/>
+      <line x1="14" y1="10" x2="14" y2="60" stroke="#78350f" stroke-width="3.6"/>
+      <path d="M14 13l-12-6v19l12-6z" fill="#e2e8f0" stroke="#09090b" stroke-width="1.6"/>
+      <path d="M14 15l9-4v15l-9-4z" fill="#94a3b8" stroke="#09090b" stroke-width="1.6"/>
+      <path d="M3 10l3.5 6-3.5 6" stroke="#dc2626" stroke-width="2" fill="none"/>
+    </svg>`),castle:b(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 240">
+      <!-- Torreón central + techo + bandera arriba -->
+      <line x1="50" y1="4" x2="50" y2="26" stroke="#facc15" stroke-width="2.8"/>
+      <polygon points="50,5 76,12 50,19" fill="#ff4000" stroke="#facc15" stroke-width="1.2"/>
+      <polygon points="24,42 50,20 76,42" fill="#b45309" stroke="#0f172a" stroke-width="2.2"/>
+      <rect x="28" y="42" width="44" height="30" fill="#64748b" stroke="#0f172a" stroke-width="2.2"/>
+      <!-- Muralla principal con ladrillos 3D escalonados -->
+      <rect x="8" y="64" width="84" height="168" rx="3" fill="#475569" stroke="#0f172a" stroke-width="3"/>
+      <g fill="#64748b" stroke="#334155" stroke-width="1.2">
+        <rect x="11" y="68" width="24" height="14"/><rect x="37" y="68" width="24" height="14"/><rect x="63" y="68" width="26" height="14"/>
+        <rect x="11" y="84" width="14" height="14"/><rect x="27" y="84" width="24" height="14"/><rect x="53" y="84" width="24" height="14"/><rect x="79" y="84" width="10" height="14"/>
+        <rect x="11" y="100" width="24" height="14"/><rect x="37" y="100" width="24" height="14"/><rect x="63" y="100" width="26" height="14"/>
+        <rect x="11" y="116" width="14" height="14"/><rect x="27" y="116" width="24" height="14"/><rect x="53" y="116" width="24" height="14"/><rect x="79" y="116" width="10" height="14"/>
+        <rect x="11" y="132" width="24" height="14"/><rect x="37" y="132" width="24" height="14"/><rect x="63" y="132" width="26" height="14"/>
+      </g>
+      <!-- Almenas -->
+      <rect x="6" y="50" width="18" height="16" fill="#94a3b8" stroke="#0f172a" stroke-width="2.2"/>
+      <rect x="41" y="50" width="18" height="16" fill="#94a3b8" stroke="#0f172a" stroke-width="2.2"/>
+      <rect x="76" y="50" width="18" height="16" fill="#94a3b8" stroke="#0f172a" stroke-width="2.2"/>
+      <!-- Ventanales iluminados -->
+      <path d="M22 106v-12a6 6 0 0 1 12 0v12z" fill="#fef08a" stroke="#0f172a" stroke-width="1.8"/>
+      <path d="M66 106v-12a6 6 0 0 1 12 0v12z" fill="#fef08a" stroke="#0f172a" stroke-width="1.8"/>
+      <!-- Portón con rastrillo -->
+      <path d="M26 232V158c0-18 48-18 48 0v74z" fill="#451a03" stroke="#facc15" stroke-width="3"/>
+      <g stroke="#cbd5e1" stroke-width="2.2">
+        <line x1="38" y1="149" x2="38" y2="232"/><line x1="50" y1="145" x2="50" y2="232"/><line x1="62" y1="149" x2="62" y2="232"/>
+        <line x1="26" y1="176" x2="74" y2="176"/><line x1="26" y1="204" x2="74" y2="204"/>
+      </g>
+    </svg>`),fortress:b(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 240">
+      <!-- Aguja central con bandera oscura en la cima -->
+      <line x1="50" y1="4" x2="50" y2="28" stroke="#ef4444" stroke-width="2.5"/>
+      <polygon points="50,5 24,12 50,19" fill="#991b1b" stroke="#ef4444" stroke-width="1.2"/>
+      <polygon points="32,62 50,16 68,62" fill="#27272a" stroke="#09090b" stroke-width="2.5"/>
+      <!-- Torres laterales -->
+      <polygon points="6,64 18,30 30,64" fill="#3f3f46" stroke="#09090b" stroke-width="2.2"/>
+      <polygon points="70,64 82,30 94,64" fill="#3f3f46" stroke="#09090b" stroke-width="2.2"/>
+      <!-- Muralla de obsidiana con ladrillos 3D y vetas de lava -->
+      <rect x="8" y="64" width="84" height="168" rx="3" fill="#18181b" stroke="#09090b" stroke-width="3"/>
+      <g fill="#27272a" stroke="#09090b" stroke-width="1.3">
+        <rect x="11" y="68" width="24" height="14"/><rect x="37" y="68" width="24" height="14"/><rect x="63" y="68" width="26" height="14"/>
+        <rect x="11" y="84" width="14" height="14"/><rect x="27" y="84" width="24" height="14"/><rect x="53" y="84" width="24" height="14"/><rect x="79" y="84" width="10" height="14"/>
+        <rect x="11" y="100" width="24" height="14"/><rect x="37" y="100" width="24" height="14"/><rect x="63" y="100" width="26" height="14"/>
+        <rect x="11" y="116" width="14" height="14"/><rect x="27" y="116" width="24" height="14"/><rect x="53" y="116" width="24" height="14"/><rect x="79" y="116" width="10" height="14"/>
+        <rect x="11" y="132" width="24" height="14"/><rect x="37" y="132" width="24" height="14"/><rect x="63" y="132" width="26" height="14"/>
+      </g>
+      <!-- Ventanas góticas con fulgor de magma -->
+      <path d="M22 110v-14l6-8 6 8v14z" fill="#ef4444" stroke="#09090b" stroke-width="1.8"/>
+      <path d="M66 110v-14l6-8 6 8v14z" fill="#ef4444" stroke="#09090b" stroke-width="1.8"/>
+      <path d="M44 90v-14l6-8 6 8v14z" fill="#ff7a00" stroke="#09090b" stroke-width="1.8"/>
+      <!-- Portal infernal con barrotes de hierro -->
+      <path d="M26 232V158c0-18 48-18 48 0v74z" fill="#450a0a" stroke="#ef4444" stroke-width="3"/>
+      <g stroke="#52525b" stroke-width="2.6">
+        <line x1="38" y1="149" x2="38" y2="232"/><line x1="50" y1="145" x2="50" y2="232"/><line x1="62" y1="149" x2="62" y2="232"/>
+      </g>
+    </svg>`)}}const N="ember_knights_best_v1",p=document.getElementById("arena"),e=p.getContext("2d"),_=document.getElementById("overlay"),W=document.getElementById("overlay-title"),ae=document.getElementById("overlay-desc"),Y=document.getElementById("start-btn"),D=document.getElementById("coins-box"),fe=document.getElementById("coins-val"),ce=document.getElementById("hp-val"),de=document.getElementById("wave-val"),he=document.getElementById("score-val"),X=document.getElementById("best-val"),ge=document.getElementById("mute-btn"),pe=document.getElementById("mute-ico"),O=document.getElementById("hut-btn"),v=document.getElementById("hut-msg"),H=[document.getElementById("reel-0"),document.getElementById("reel-1"),document.getElementById("reel-2")],u=ne();let M=[],k=[],T=[],B=[],C=[],I=[],P=[];const $=new Map,V=new Map,E=new Map;let R=!1;function me(){try{return Number(localStorage.getItem(N)||"0")||0}catch{return 0}}function ye(t){try{localStorage.setItem(N,String(t))}catch{}}let S=me();X.textContent=String(S);let d=U(),x=!1,q=0;"serviceWorker"in navigator&&window.addEventListener("load",()=>{navigator.serviceWorker.register("/sw.js").catch(()=>{})});ge.addEventListener("click",()=>{const t=m.toggleMute();pe.textContent=t?"🔇":"🔊"});document.querySelectorAll(".unit-btn").forEach(t=>{t.addEventListener("click",()=>{const i=t.dataset.unit;d.selectedUnit=i,document.querySelectorAll(".unit-btn").forEach(s=>s.classList.remove("active")),t.classList.add("active")})});document.querySelectorAll(".power-btn").forEach(t=>{t.addEventListener("click",()=>{if(!x)return;const i=t.dataset.power;if(re(d,i)){m.playPower(i),B.push({kind:i,progress:0});const s=i==="slow"?"❄️ ¡BARRIDO DE HIELO (6s)!":i==="firestorm"?"🔥 ¡OLA DE FUEGO (-50 HP)!":"🛡️ ¡FURIA DORADA!";k.push({text:s,x:p.width*.5,y:48,color:"#fef08a",life:1.3})}})});function xe(t){const i=p.getBoundingClientRect(),s=(t-i.top)/i.height;return s<1/3?0:s<2/3?1:2}p.addEventListener("pointerdown",t=>{x&&G(d,xe(t.clientY))});window.addEventListener("keydown",t=>{x&&(t.key==="1"&&G(d,0),t.key==="2"&&G(d,1),t.key==="3"&&G(d,2))});Y.addEventListener("click",()=>{W.classList.remove("game-over-title");const t=d.selectedUnit;d=U(),d.selectedUnit=t,M=[],k=[],T=[],B=[],C=[],I=[],P=[],$.clear(),V.clear(),E.clear(),R=!1,x=!0,q=performance.now(),m.startMusic(),v.textContent="Gana monedas de oro derrotando orcos y tira para cargar hechizos en el tablero.",_.classList.add("hidden"),requestAnimationFrame(K)});O.addEventListener("click",()=>{if(!x||R||d.coins<z)return;const t=ie(d);if(!t)return;R=!0;const i=h=>`<svg class="reel-ico"><use href="#i-${h}"/></svg>`,s=["ice","fire","gem","dragon"],a=t==="slow"?["ice","ice","ice"]:t==="firestorm"?["fire","fire","fire"]:t==="ready"?["gem","gem","gem"]:["ice","fire","gem"];v.textContent="Girando rodillos...",H.forEach(h=>h.classList.add("spinning"));const l=setInterval(()=>{m.playSlotTick(),H.forEach(h=>{h.classList.contains("spinning")&&(h.innerHTML=i(s[Math.floor(Math.random()*s.length)]))})},85);[350,620,900].forEach((h,o)=>{setTimeout(()=>{H[o].classList.remove("spinning"),H[o].innerHTML=i(a[o]),o===2&&(clearInterval(l),R=!1,t==="miss"?(m.playSlotMiss(),v.textContent="Casi... Sin premio esta vez. ¡Consigue 2 monedas y vuelve a tirar!"):(m.playSlotWin(),t==="slow"?v.textContent="❄️ ¡Premio! Hielo 5s cargado en tu tablero":t==="firestorm"?v.textContent="🔥 ¡Premio! Fuego 5s cargado en tu tablero":v.textContent="💎 ¡Premio! Furia 5s cargada en tu tablero"))},h)})});function we(){["knight","archer","dragon"].forEach(t=>{const i=d.unitCooldowns[t],s=te[t],a=document.getElementById(`cd-${t}`),l=document.getElementById(`st-${t}`),h=document.querySelector(`.unit-btn[data-unit="${t}"]`),o=Math.max(0,Math.min(100,(s-i)/s*100));a.style.width=`${o}%`,i>0?(l.textContent="⏳ Cargando energía...",h.classList.add("cooling"),h.classList.remove("ready-alert")):(l.textContent="⚡ ¡LISTO PARA USAR!",h.classList.remove("cooling"),h.classList.add("ready-alert"))}),["slow","firestorm","ready"].forEach(t=>{const i=d.powers[t],s=document.getElementById(`pwr-${t}`),a=document.getElementById(`cnt-${t}`);a.textContent=String(i),s.disabled=!x||i<=0,s.classList.toggle("ready",x&&i>0)})}function F(t,i,s,a,l){e.fillStyle="#09090b",e.fillRect(t-s/2,i,s,5),e.fillStyle=l,e.fillRect(t-s/2,i,s*Math.max(0,a),5)}function w(t,i,s,a,l=1){const h=(6+Math.sin(s*.024+t)*2.5)*l,o=e.createRadialGradient(t,i,1,t,i,h*2.6);o.addColorStop(0,"#fef08a"),o.addColorStop(.45,a),o.addColorStop(1,"rgba(0,0,0,0)"),e.fillStyle=o,e.beginPath(),e.arc(t,i,h*2.6,0,Math.PI*2),e.fill(),e.fillStyle="#fde047",e.beginPath(),e.moveTo(t-3*l,i),e.quadraticCurveTo(t,i-12*l-h*.4,t+3*l,i),e.fill()}function ke(t,i,s){const a=Math.max(3.5,Math.abs(Math.cos(s))*14);e.save(),e.shadowColor="#facc15",e.shadowBlur=16,e.fillStyle="#713f12",e.beginPath(),e.ellipse(t+1.5,i+1.5,a,14,0,0,Math.PI*2),e.fill();const l=e.createRadialGradient(t-3,i-4,1,t,i,14);l.addColorStop(0,"#ffffff"),l.addColorStop(.25,"#fef08a"),l.addColorStop(.65,"#facc15"),l.addColorStop(1,"#b45309"),e.fillStyle=l,e.beginPath(),e.ellipse(t,i,a,14,0,0,Math.PI*2),e.fill(),e.lineWidth=2,e.strokeStyle="#713f12",e.stroke(),a>7&&(e.strokeStyle="#fef9c3",e.lineWidth=1.2,e.beginPath(),e.ellipse(t,i,a*.72,10,0,0,Math.PI*2),e.stroke(),e.fillStyle="#713f12",e.font="bold 12px system-ui",e.textAlign="center",e.textBaseline="middle",e.fillText("$",t,i+.5)),e.restore()}function ue(t,i,s,a){const l=t.progress*i,h=200,o=e.createLinearGradient(l-h,0,l+40,0);t.kind==="firestorm"?(o.addColorStop(0,"rgba(255, 64, 0, 0)"),o.addColorStop(.5,"rgba(255, 80, 0, 0.88)"),o.addColorStop(.86,"rgba(254, 240, 138, 0.96)"),o.addColorStop(1,"rgba(255, 255, 255, 0)")):t.kind==="slow"?(o.addColorStop(0,"rgba(56, 189, 248, 0)"),o.addColorStop(.5,"rgba(56, 189, 248, 0.88)"),o.addColorStop(.86,"rgba(224, 242, 254, 0.98)"),o.addColorStop(1,"rgba(255, 255, 255, 0)")):(o.addColorStop(0,"rgba(250, 204, 21, 0)"),o.addColorStop(.5,"rgba(56, 189, 248, 0.85)"),o.addColorStop(.86,"rgba(254, 240, 138, 0.98)"),o.addColorStop(1,"rgba(255, 255, 255, 0)")),e.fillStyle=o,e.fillRect(l-h,0,h+40,s);for(let n=14;n<s-10;n+=20)for(let r=0;r<3;r++){const f=l-r*36+Math.sin(a*.025+n+r)*16,c=n+Math.cos(a*.02+r*2+n)*6;t.kind==="firestorm"?w(f,c,a+r*50,r===0?"#ff4000":"#ff7a00",1.45-r*.15):t.kind==="slow"?(e.fillStyle=r===0?"#ffffff":"#bae6fd",e.beginPath(),e.moveTo(f,c-9),e.lineTo(f+8,c),e.lineTo(f,c+9),e.lineTo(f-8,c),e.closePath(),e.fill(),e.beginPath(),e.arc(f-14,c+7,3.5,0,Math.PI*2),e.fill()):(e.strokeStyle="#facc15",e.lineWidth=2.5,e.strokeRect(f-7,c-9,14,18))}}function j(t){const i=p.width,s=p.height,a=s/3,l=e.createLinearGradient(0,0,i,0);l.addColorStop(0,"#365e32"),l.addColorStop(.45,"#254a29"),l.addColorStop(.75,"#1f1419"),l.addColorStop(1,"#080306"),e.fillStyle=l,e.fillRect(0,0,i,s);const h=e.createRadialGradient(i-40,s*.5,20,i-40,s*.5,230);h.addColorStop(0,"rgba(185, 28, 28, 0.34)"),h.addColorStop(1,"rgba(0, 0, 0, 0)"),e.fillStyle=h,e.fillRect(i-280,0,280,s),e.fillStyle="rgba(0, 0, 0, 0.25)",e.beginPath(),e.moveTo(0,48),e.lineTo(140,18),e.lineTo(290,42),e.lineTo(460,14),e.lineTo(630,38),e.lineTo(i,20),e.lineTo(i,0),e.lineTo(0,0),e.closePath(),e.fill();for(let o=0;o<3;o++){const n=o*a,r=e.createLinearGradient(0,0,i,0);r.addColorStop(0,"rgba(74, 222, 128, 0.22)"),r.addColorStop(.55,"rgba(34, 197, 94, 0.08)"),r.addColorStop(1,"rgba(0, 0, 0, 0.52)"),e.fillStyle=r,e.fillRect(0,n,i,a),e.strokeStyle="rgba(134, 239, 172, 0.45)",e.lineWidth=1.6;for(let c=84;c<i*.48;c+=76){const g=n+a*.14;e.beginPath(),e.moveTo(c,g),e.lineTo(c-4,g-8),e.moveTo(c,g),e.lineTo(c+1,g-10),e.moveTo(c,g),e.lineTo(c+5,g-7),e.stroke()}e.fillStyle="rgba(226, 232, 240, 0.22)";for(let c=i*.62;c<i-90;c+=98){const g=n+a*.88;e.beginPath(),e.arc(c+o*21%30,g,4,0,Math.PI*2),e.fill()}const f=e.createLinearGradient(64,0,i-64,0);f.addColorStop(0,"#785e43"),f.addColorStop(.55,"#4b3829"),f.addColorStop(1,"#221216"),e.fillStyle=f,e.fillRect(64,n+a*.24,i-128,a*.52),e.strokeStyle=d.slowTimer>0?"rgba(125, 211, 252, 0.5)":"rgba(255, 191, 0, 0.34)",e.lineWidth=1.8,e.strokeRect(64,n+a*.24,i-128,a*.52);for(let c=78;c<i-82;c+=38){const g=c+o*17%14,y=c>i*.62;e.fillStyle=y?"rgba(15, 10, 12, 0.55)":"rgba(255, 248, 220, 0.14)",e.fillRect(g,n+a*.34,24,10),e.fillRect(g+12,n+a*.54,22,10),e.strokeStyle=y?"rgba(239, 68, 68, 0.22)":"rgba(255, 255, 255, 0.12)",e.lineWidth=1,e.strokeRect(g,n+a*.34,24,10)}e.fillStyle="rgba(203, 213, 225, 0.16)",e.fillRect(64,n+a*.22,i-128,3),e.fillRect(64,n+a*.76,i-128,3),e.strokeStyle="rgba(239, 68, 68, 0.45)",e.lineWidth=1.6,e.beginPath(),e.moveTo(i*.72,n+a*.34),e.lineTo(i*.76,n+a*.48),e.lineTo(i*.74,n+a*.64),e.stroke(),w(148+o*24,n+a*.2,t,"#ffbf00",.62),w(i-148-o*24,n+a*.2,t,"#ef4444",.68),e.fillStyle="rgba(255, 240, 200, 0.68)",e.font="bold 11px monospace",e.textAlign="left",e.fillText(`CARRIL ${o+1}`,74,n+16)}for(let o=0;o<16;o++){const n=(o*67+t*.018)%(i-140)+70,r=28+(o*43+Math.sin(t*.004+o)*18)%(s-56);e.fillStyle=n<i*.52?"rgba(254, 240, 138, 0.45)":"rgba(239, 68, 68, 0.5)",e.beginPath(),e.arc(n,r,1.8,0,Math.PI*2),e.fill()}u.castle.complete&&e.drawImage(u.castle,4,8,76,s-16),u.fortress.complete&&e.drawImage(u.fortress,i-80,8,76,s-16),[[66,36,"#ff7a00",1.1],[66,s*.5,"#ffbf00",.9],[66,s-36,"#ff7a00",1.1],[22,22,"#ff4000",.85],[i-66,36,"#ef4444",1.2],[i-66,s*.5,"#ff4000",1],[i-66,s-36,"#ef4444",1.2],[i-22,24,"#dc2626",.9]].forEach(([o,n,r,f])=>w(o,n,t,r,f));for(const o of M){const n=o.lane*a+a/2,r=o.x/100*i;if(o.kind==="arrow")e.strokeStyle="rgba(254, 240, 138, 0.45)",e.lineWidth=5,e.beginPath(),e.moveTo(r-24,n),e.lineTo(r-6,n),e.stroke(),e.strokeStyle="#fef08a",e.lineWidth=3,e.beginPath(),e.moveTo(r-14,n),e.lineTo(r+7,n),e.stroke(),e.fillStyle="#fff",e.beginPath(),e.moveTo(r+12,n),e.lineTo(r+4,n-4.5),e.lineTo(r+4,n+4.5),e.fill();else if(o.kind==="fire"){const f=e.createRadialGradient(r,n,2,r,n,22);f.addColorStop(0,"#ffffff"),f.addColorStop(.25,"#fef08a"),f.addColorStop(.55,"#ff7a00"),f.addColorStop(1,"rgba(255, 64, 0, 0)"),e.fillStyle=f,e.beginPath(),e.arc(r,n,22,0,Math.PI*2),e.fill(),e.fillStyle="#ff4000",e.beginPath(),e.arc(r-12,n+Math.sin(t*.05)*4,4,0,Math.PI*2),e.fill()}else e.strokeStyle="#fef08a",e.lineWidth=4,e.beginPath(),e.arc(r+12,n,15,-.85,.85),e.stroke(),e.strokeStyle="#ff4000",e.lineWidth=2.5,e.beginPath(),e.arc(r+18,n,10,-.7,.7),e.stroke()}for(const o of d.allies){const n=o.x/100*i,r=Math.sin(t*(o.kind==="knight"?.015:.009)+o.id)*3,f=o.lane*a+a/2+r,c=o.kind==="archer"?46:62,g=48;e.fillStyle=o.kind==="dragon"?"rgba(255, 122, 0, 0.22)":"rgba(250, 204, 21, 0.16)",e.beginPath(),e.ellipse(n,o.lane*a+a/2+20,20,6,0,0,Math.PI*2),e.fill();const y=u[o.kind];y.complete&&e.drawImage(y,n-c/2,f-g/2,c,g),F(n,f-g/2-7,36,o.hp/o.maxHp,"#fbbf24")}for(const o of d.enemies){const n=o.x/100*i,r=d.barrierTimer>0?0:Math.sin(t*(d.slowTimer>0?.005:.011)+o.id)*2.5,f=o.lane*a+a/2+r;e.fillStyle="rgba(220, 38, 38, 0.18)",e.beginPath(),e.ellipse(n,o.lane*a+a/2+20,18,5.5,0,0,Math.PI*2),e.fill(),u.enemy.complete&&e.drawImage(u.enemy,n-23,f-23,46,46);const c=E.get(o.id)??0;c>0&&(e.fillStyle=`rgba(255, 50, 40, ${Math.min(.7,c*3.2)})`,e.beginPath(),e.arc(n,f,24,0,Math.PI*2),e.fill()),d.slowTimer>0&&(e.fillStyle="rgba(56, 189, 248, 0.42)",e.strokeStyle="#e0f2fe",e.lineWidth=2,e.beginPath(),e.arc(n,f,23,0,Math.PI*2),e.fill(),e.stroke()),d.burnTimer>0&&(w(n-8,f+6,t,"#ff4000",.95),w(n+8,f+4,t+90,"#ff7a00",.95)),d.barrierTimer>0&&(e.save(),e.strokeStyle="#facc15",e.lineWidth=3,e.shadowColor="#38bdf8",e.shadowBlur=12,e.strokeRect(n-24,f-25,48,48),e.fillStyle="rgba(56, 189, 248, 0.24)",e.fillRect(n-24,f-25,48,48),e.restore()),F(n,f-29,34,o.hp/o.maxHp,d.slowTimer>0?"#38bdf8":d.barrierTimer>0?"#facc15":"#22c55e")}if(d.barrierTimer>0){const o=.7+Math.sin(t*.015)*.3;e.save(),e.fillStyle=`rgba(56, 189, 248, ${.22*o})`,e.fillRect(i*.38,12,16,s-24),e.strokeStyle="#facc15",e.lineWidth=3,e.shadowColor="#38bdf8",e.shadowBlur=16,e.strokeRect(i*.38,12,16,s-24),e.restore()}if(d.slowTimer>0){e.fillStyle="rgba(224, 242, 254, 0.85)";for(let o=0;o<48;o++){const n=(o*73+t*.08)%(i-40)+20,r=(o*53+t*.11)%(s-20)+10;e.beginPath(),e.arc(n,r,2+o%3,0,Math.PI*2),e.fill()}}if(d.burnTimer>0)for(let o=0;o<22;o++){const n=(o*89+Math.sin(t*.01+o)*20)%(i-140)+70,r=((o*61-t*.09)%s+s)%s;w(n,r,t+o*30,o%2===0?"#ff4000":"#ff7a00",.9)}for(const o of B)ue(o,i,s,t);for(const o of T)ke(o.x,o.y,o.spin);for(const o of C){const n=Math.max(0,o.life/1.1);e.save(),e.globalAlpha=n,e.shadowColor="#e0f2fe",e.shadowBlur=12,e.fillStyle="#f8fafc",e.beginPath(),e.arc(o.x,o.y-6,12,Math.PI,0),e.lineTo(o.x+12,o.y+12),e.lineTo(o.x+6,o.y+7),e.lineTo(o.x,o.y+12),e.lineTo(o.x-6,o.y+7),e.lineTo(o.x-12,o.y+12),e.closePath(),e.fill(),e.fillStyle="#0f172a",e.beginPath(),e.arc(o.x-4,o.y-6,2,0,Math.PI*2),e.arc(o.x+4,o.y-6,2,0,Math.PI*2),e.fill(),e.restore()}for(const o of P){const n=Math.max(0,o.life/1.15);e.save(),e.globalAlpha=n,e.shadowColor="#ef4444",e.shadowBlur=10,e.fillStyle="#f8fafc",e.beginPath(),e.arc(o.x,o.y-4,10,0,Math.PI*2),e.fill(),e.fillRect(o.x-6,o.y+2,12,7),e.fillStyle="#09090b",e.beginPath(),e.arc(o.x-3.5,o.y-4,2.3,0,Math.PI*2),e.arc(o.x+3.5,o.y-4,2.3,0,Math.PI*2),e.fill(),e.beginPath(),e.moveTo(o.x-1.5,o.y+1),e.lineTo(o.x+1.5,o.y+1),e.lineTo(o.x,o.y-1.5),e.fill(),e.fillRect(o.x-3.5,o.y+4.5,1.5,3),e.fillRect(o.x-.5,o.y+4.5,1.5,3),e.fillRect(o.x+2.5,o.y+4.5,1.5,3),e.restore()}for(const o of I){const r=1-o.life/1.85,f=24+r*68;e.save(),e.globalAlpha=Math.max(0,Math.min(1,o.life/1.85+.15));const c=e.createRadialGradient(o.x,o.y,4,o.x,o.y,f);c.addColorStop(0,"#ffffff"),c.addColorStop(.22,"#fef08a"),c.addColorStop(.55,"#ff4000"),c.addColorStop(.85,"rgba(185, 28, 28, 0.7)"),c.addColorStop(1,"rgba(220, 38, 38, 0)"),e.fillStyle=c,e.beginPath(),e.arc(o.x,o.y,f,0,Math.PI*2),e.fill(),e.strokeStyle="#ffbf00",e.lineWidth=4,e.beginPath(),e.arc(o.x,o.y,f*.82,0,Math.PI*2),e.stroke(),e.strokeStyle="#ef4444",e.lineWidth=2.5,e.beginPath(),e.arc(o.x,o.y,f*.55,0,Math.PI*2),e.stroke();for(let g=0;g<8;g++){const y=g/8*Math.PI*2+t*.004,J=o.x+Math.cos(y)*(10+r*34),Q=o.y+Math.sin(y)*(10+r*30);w(J,Q,t+g*40,g%2===0?"#ff4000":"#ff7a00",1.35)}e.restore()}for(const o of k)e.globalAlpha=Math.max(0,o.life*1.3),e.fillStyle=o.color,e.font="bold 14px system-ui",e.textAlign="center",e.fillText(o.text,o.x,o.y),e.globalAlpha=1;fe.textContent=String(d.coins),ce.textContent=`${d.castleHp}%`,de.textContent=String(d.wave),he.textContent=String(d.score),we(),O.disabled=!x||R||d.coins<z,R?O.textContent="Girando...":O.innerHTML=`Tirar (${z} <svg class="coin-ico"><use href="#i-coin"/></svg>)`}function K(t){const i=Math.min(.05,(t-q)/1e3);q=t;const s=d.allies.map(r=>({id:r.id,x:r.x,lane:r.lane})),a=d.enemies.map(r=>({id:r.id,x:r.x,lane:r.lane})),l=d.coins,h=d.score,o=d.castleHp;le(d,i);const n=new Set(d.allies.map(r=>r.id));for(const r of s)!n.has(r.id)&&r.x>=87&&C.push({x:p.width-68,y:r.lane*(p.height/3)+p.height/6,life:1.1});if(d.castleHp<o){m.playFire();const r=a.find(f=>f.x<=7.5)??{lane:1};I.push({x:56,y:r.lane*(p.height/3)+p.height/6,life:1.85})}for(const r of d.enemies){const f=V.get(r.id);f!==void 0&&r.hp<f&&E.set(r.id,.22),V.set(r.id,r.hp)}for(const[r,f]of E.entries())f-i<=0?E.delete(r):E.set(r,f-i);if(d.coins>l){m.playOrcDeath();const r=new Set(d.enemies.map(g=>g.id)),f=a.filter(g=>!r.has(g.id)&&g.x>7),c=f[0]??{x:50,lane:1};for(const g of f)P.push({x:g.x/100*p.width,y:g.lane*(p.height/3)+p.height/6,life:1.15});T.push({x:c.x/100*p.width,y:c.lane*(p.height/3)+p.height/6,targetX:p.width*.45,targetY:16,spin:0,life:.75}),D.classList.add("coin-pop"),setTimeout(()=>D.classList.remove("coin-pop"),240)}d.score>h&&k.push({text:`+${d.score-h} pts`,x:p.width*.42,y:28,color:"#ffbf00",life:.9});for(const r of d.allies){const f=$.get(r.id)??0;if(r.atkTimer>f+.2){r.kind==="archer"?m.playArrow():r.kind==="dragon"?m.playFire():m.playLance();const c=d.enemies.filter(g=>g.lane===r.lane&&g.x>=r.x).sort((g,y)=>g.x-y.x)[0];M.push({kind:r.kind==="dragon"?"fire":r.kind==="archer"?"arrow":"slash",lane:r.lane,x:r.x+3,targetX:c?c.x:r.x+18,life:r.kind==="knight"?.18:.32}),c&&k.push({text:`-${L[r.kind].damage}`,x:c.x/100*p.width,y:c.lane*(p.height/3)+28,color:r.kind==="dragon"?"#ff7a00":"#fef08a",life:.65})}$.set(r.id,r.atkTimer)}for(const r of M)r.life-=i,r.kind!=="slash"&&(r.x+=(r.targetX-r.x)*Math.min(1,i*12));M=M.filter(r=>r.life>0);for(const r of B)r.progress+=i*.52;B=B.filter(r=>r.progress<=1.25);for(const r of T)r.life-=i,r.spin+=i*14,r.x+=(r.targetX-r.x)*Math.min(1,i*6),r.y+=(r.targetY-r.y)*Math.min(1,i*6);T=T.filter(r=>r.life>0);for(const r of k)r.life-=i,r.y-=i*22;k=k.filter(r=>r.life>0);for(const r of C)r.life-=i,r.y-=i*34;C=C.filter(r=>r.life>0);for(const r of I)r.life-=i;I=I.filter(r=>r.life>0);for(const r of P)r.life-=i,r.y-=i*28;if(P=P.filter(r=>r.life>0),j(t),d.gameOver){x=!1,m.stopMusic(),d.score>S&&(S=d.score,ye(S),X.textContent=String(S)),W.textContent="GAME OVER",W.classList.add("game-over-title"),ae.innerHTML=`<span class="go-score">Puntuación: <strong>${d.score} pts</strong> · Oleada ${d.wave}</span><br><span class="go-best">🏆 Récord: <strong>${S} pts</strong></span>`,Y.textContent="Jugar de nuevo",_.classList.remove("hidden");return}x&&requestAnimationFrame(K)}setTimeout(()=>j(performance.now()),80);
+</script></body>
+</html>
